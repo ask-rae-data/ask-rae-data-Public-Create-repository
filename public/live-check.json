@@ -1,109 +1,50 @@
 {
- "checkedAt": "2026-11-27T20:00:08.845Z",
- "checked": 2808,
- "closed": 13,
+ "checkedAt": "2026-11-28T18:58:53.359Z",
+ "checked": 2615,
+ "closed": 4,
  "applied": true,
  "tally": {
-  "unknown: page needs javascript": 953,
-  "open: smartrecruiters": 51,
-  "open: page ok": 855,
-  "unknown: workday 429": 582,
-  "open: workday": 42,
-  "closed: page says closed": 2,
-  "open: greenhouse": 153,
+  "open: smartrecruiters": 50,
+  "unknown: page needs javascript": 863,
+  "open: page ok": 828,
+  "open: ashby": 91,
+  "open: greenhouse": 154,
+  "unknown: workday 429": 573,
+  "open: workday": 17,
   "unknown: page 500": 7,
-  "open: ashby": 95,
-  "unknown: page 429": 22,
-  "unknown: page 403": 10,
-  "closed: ashby not listed": 1,
-  "closed: page 410": 5,
-  "open: page has apply button": 6,
-  "closed: page 404": 2,
-  "unknown: workday 422": 1,
-  "unknown: workday 403": 16,
-  "closed: smartrecruiters inactive": 1,
+  "unknown: page 403": 9,
+  "closed: page 410": 3,
+  "open: page has apply button": 5,
+  "closed: page says closed": 1,
   "unknown: ashby board": 1,
-  "closed: greenhouse 404": 2,
+  "unknown: workday 403": 10,
+  "unknown: workday 422": 2,
   "unknown: timeout": 1
  },
  "removed": [
   {
-   "title": "Medical Receptionist",
-   "company": "TEKsystems",
-   "url": "https://careers.teksystems.com/us/en/job/JP-006387114/Medical-Receptionist",
-   "why": "page says: no longer available"
-  },
-  {
-   "title": "Administrative Assistant Reception",
-   "company": "TEKsystems",
-   "url": "https://careers.teksystems.com/us/en/job/JP-006443218/Administrative-Assistant-Reception",
-   "why": "page says: no longer available"
-  },
-  {
-   "title": "Executive Assistant, Founder's Office",
-   "company": "Clera",
-   "url": "https://jobs.ashbyhq.com/Clera/e2a96e58-a495-44a1-8bec-33ba79a30292",
-   "why": "ashby not listed"
-  },
-  {
-   "title": "Executive Assistant & BD Associate",
-   "company": "Devoted Studios",
-   "url": "https://jobs.workable.com/view/mVDqhyY8qE5D5cgfZkofdJ/hybrid-executive-assistant-%26-bd-associate-in-los-angeles-at-devoted-studios",
-   "why": "page 410"
-  },
-  {
-   "title": "Executive Assistant, Office of the CTO",
-   "company": "Jobgether",
-   "url": "https://jobs.lever.co/jobgether/2409f338-4c5c-4fea-a82c-9b2f90711002",
-   "why": "page 404"
-  },
-  {
    "title": "Executive Assistant",
-   "company": "Na Ali'i Consulting & Sales, LLC.",
-   "url": "https://careers-nakupuna.icims.com/jobs/7270/executive-assistant/job",
+   "company": "Woodland Healthcare",
+   "url": "https://careers-commonspirit.icims.com/jobs/509894/executive-assistant/job",
    "why": "page 410"
   },
   {
-   "title": "Medical Receptionist",
-   "company": "US Physical Therapy",
-   "url": "https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990016856746-medical-receptionist",
-   "why": "smartrecruiters inactive"
+   "title": "Chief of Staff",
+   "company": "State of Vermont",
+   "url": "https://careers.vermont.gov/job/Montpelier-Chief-of-Staff-VT-05601/1450973700/",
+   "why": "page says: position has been filled"
   },
   {
-   "title": "Receptionist HCC",
-   "company": "PruittHealth",
-   "url": "https://careers.pruitthealth.com/us/en/job/PTRHUS2614319EXTERNALENUS/Receptionist-HCC",
+   "title": "Administrative Assistant – Marketing Support",
+   "company": "Palm Aire Professional Services",
+   "url": "https://join.com/companies/palmaireprofessionalservices/16992756-administrative-assistant-marketing-support",
    "why": "page 410"
   },
   {
-   "title": " Medical Receptionist",
-   "company": "ConvenientMD",
-   "url": "https://job-boards.greenhouse.io/convenientmd/jobs/5476501008",
-   "why": "greenhouse 404"
-  },
-  {
-   "title": "Office Manager & Executive Assistant to the CEO",
-   "company": "Clearspace Offices Inc.",
-   "url": "https://join.com/companies/clearspaceto/16918407-office-manager-and-executive-assistant-to-the-ceo",
+   "title": "Contracts Administrative Assistant",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006418961/Contracts-Administrative-Assistant",
    "why": "page 410"
-  },
-  {
-   "title": "Senior Executive Assistant to CMO and CPO",
-   "company": "H&R Block",
-   "url": "https://careers-hrblock.icims.com/jobs/79562/senior-executive-assistant-to-cmo-and-cpo/job",
-   "why": "page 410"
-  },
-  {
-   "title": "Medical Receptionist",
-   "company": "ConvenientMD",
-   "url": "https://job-boards.greenhouse.io/convenientmd/jobs/5469417008",
-   "why": "greenhouse 404"
-  },
-  {
-   "title": "Administrative Coordinator II - Global Health - ISM",
-   "company": "Mount Sinai Health Systems",
-   "url": "https://careers.mountsinai.org/jobs/3042758",
-   "why": "page 404"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T20:00:09.013Z",
+ "generatedAt": "2026-11-28T18:58:53.845Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -72,19 +72,6 @@
    "level": "cos"
   },
   {
-   "title": "Executive Assistant To The CEO",
-   "company": "Milliman",
-   "city": "Seattle",
-   "state": "WA",
-   "workplace": "Hybrid",
-   "payMin": 98592,
-   "payMax": 157893,
-   "posted": "2026-11-23T22:51:58.679",
-   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=a59223ff-154f-4524-9a51-ff64a36eec4b",
-   "source": "Ultipro",
-   "level": "ea"
-  },
-  {
    "title": "Executive Assistant - President & CFO",
    "company": "Doctronic",
    "city": "New York",
@@ -108,6 +95,19 @@
    "posted": "2026-11-26T03:41:00",
    "url": "https://jobs.keysight.com/external/jobs/58787",
    "source": "iCIMS",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant to the CEO",
+   "company": "Baselayer",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "On-site",
+   "payMin": 100000,
+   "payMax": 140000,
+   "posted": "2026-11-25T20:33:17",
+   "url": "https://job-boards.greenhouse.io/baselayer/jobs/5494875008",
+   "source": "Greenhouse",
    "level": "ea"
   }
  ]
