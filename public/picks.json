@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T18:58:53.845Z",
+ "generatedAt": "2026-11-29T19:16:49.477Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -46,45 +46,6 @@
  ],
  "post": [
   {
-   "title": "Executive Assistant to CEO",
-   "company": "Harmonic",
-   "city": "Palo Alto",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 125000,
-   "payMax": 190000,
-   "posted": "2026-11-25T00:00:00",
-   "url": "https://jobs.ashbyhq.com/Harmonic/8be17330-5ca6-44eb-ab99-da36009469c8",
-   "source": "Ashby",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant to the CMO and Head of Federal",
-   "company": "Peregrine Technologies",
-   "city": "Washington",
-   "state": "DC",
-   "workplace": "Hybrid",
-   "payMin": 135000,
-   "payMax": 170000,
-   "posted": "2026-11-24T19:14:42",
-   "url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4758376005",
-   "source": "Greenhouse",
-   "level": "cos"
-  },
-  {
-   "title": "Executive Assistant - President & CFO",
-   "company": "Doctronic",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "On-site",
-   "payMin": 140000,
-   "payMax": 155000,
-   "posted": "2026-11-25T00:00:00",
-   "url": "https://jobs.ashbyhq.com/doctronic/17132da0-6f28-4fc8-b4fb-01896edf44f1",
-   "source": "Ashby",
-   "level": "ea"
-  },
-  {
    "title": "Executive Assistant, Global Tax",
    "company": "Keysight Technologies, Inc.",
    "city": "San Francisco",
@@ -109,6 +70,45 @@
    "url": "https://job-boards.greenhouse.io/baselayer/jobs/5494875008",
    "source": "Greenhouse",
    "level": "ea"
+  },
+  {
+   "title": "Executive Assistant to SVP",
+   "company": "Royal Bank of Canada",
+   "city": "Jersey City",
+   "state": "NJ",
+   "workplace": "Hybrid",
+   "payMin": 70000,
+   "payMax": 120000,
+   "posted": "2026-11-27T00:00:00",
+   "url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193720EXTERNALENCA/Executive-Assistant-to-SVP",
+   "source": "Phenom",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant to SVP",
+   "company": "RBC",
+   "city": "Jersey City",
+   "state": "NJ",
+   "workplace": "Hybrid",
+   "payMin": 70000,
+   "payMax": 120000,
+   "posted": "2026-11-27T00:00:00",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/Jersey-City-New-Jersey-United-States-of-America/Executive-Assistant-to-SVP_R-0000193720-2",
+   "source": "Workday",
+   "level": "ea"
+  },
+  {
+   "title": "Administrative Assistant",
+   "company": "Marathon Asset Management, LP",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "On-site",
+   "payMin": 100000,
+   "payMax": 110000,
+   "posted": "2026-11-28T09:26:10.28",
+   "url": "https://careers-marathonfund.icims.com/jobs/1284/administrative-assistant/job",
+   "source": "iCIMS",
+   "level": "admin"
   }
  ]
 }

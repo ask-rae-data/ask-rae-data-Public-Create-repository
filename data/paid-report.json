@@ -1,13 +1,13 @@
 {
  "summary": {
   "mode": "full",
-  "at": "2026-11-28T18:57:45.389Z",
+  "at": "2026-11-29T19:15:38.683Z",
   "endpoint": "https://active-jobs-db.p.rapidapi.com/active-ats",
   "probes": [],
   "calls": 15,
-  "raw": 106,
-  "keptThisRun": 104,
-  "storeTotal": 2696,
+  "raw": 46,
+  "keptThisRun": 45,
+  "storeTotal": 2363,
   "errors": []
  },
  "sample": null

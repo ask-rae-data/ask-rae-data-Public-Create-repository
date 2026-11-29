@@ -1,50 +1,45 @@
 {
- "checkedAt": "2026-11-28T18:58:53.359Z",
- "checked": 2615,
- "closed": 4,
+ "checkedAt": "2026-11-29T19:16:49.354Z",
+ "checked": 2288,
+ "closed": 3,
  "applied": true,
  "tally": {
-  "open: smartrecruiters": 50,
-  "unknown: page needs javascript": 863,
-  "open: page ok": 828,
-  "open: ashby": 91,
-  "open: greenhouse": 154,
-  "unknown: workday 429": 573,
-  "open: workday": 17,
-  "unknown: page 500": 7,
-  "unknown: page 403": 9,
-  "closed: page 410": 3,
-  "open: page has apply button": 5,
-  "closed: page says closed": 1,
+  "unknown: page needs javascript": 713,
+  "open: page ok": 731,
+  "open: greenhouse": 165,
+  "open: workday": 40,
+  "open: smartrecruiters": 45,
+  "open: ashby": 88,
+  "unknown: workday 429": 477,
+  "unknown: page 500": 6,
+  "unknown: workday 403": 6,
+  "unknown: page 403": 8,
+  "open: page has apply button": 3,
+  "closed: page 410": 1,
+  "unknown: workday 422": 1,
   "unknown: ashby board": 1,
-  "unknown: workday 403": 10,
-  "unknown: workday 422": 2,
+  "closed: workday 404": 1,
+  "closed: page says closed": 1,
   "unknown: timeout": 1
  },
  "removed": [
   {
    "title": "Executive Assistant",
-   "company": "Woodland Healthcare",
-   "url": "https://careers-commonspirit.icims.com/jobs/509894/executive-assistant/job",
+   "company": "U.S. Bank National Association",
+   "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260036048EXTERNALENGLOBAL/Executive-Assistant",
    "why": "page 410"
   },
   {
-   "title": "Chief of Staff",
-   "company": "State of Vermont",
-   "url": "https://careers.vermont.gov/job/Montpelier-Chief-of-Staff-VT-05601/1450973700/",
-   "why": "page says: position has been filled"
+   "title": "Executive Assistant",
+   "company": "CVS Health",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Connecticut/Executive-Assistant_R1088930",
+   "why": "workday 404"
   },
   {
-   "title": "Administrative Assistant – Marketing Support",
-   "company": "Palm Aire Professional Services",
-   "url": "https://join.com/companies/palmaireprofessionalservices/16992756-administrative-assistant-marketing-support",
-   "why": "page 410"
-  },
-  {
-   "title": "Contracts Administrative Assistant",
-   "company": "Aston Carter",
-   "url": "https://careers.astoncarter.com/us/en/job/JP-006418961/Contracts-Administrative-Assistant",
-   "why": "page 410"
+   "title": "Medical Administrative Assistant",
+   "company": "TEKsystems",
+   "url": "https://careers.teksystems.com/us/en/job/JP-006395140/Medical-Administrative-Assistant",
+   "why": "page says: no longer available"
   }
  ]
 }

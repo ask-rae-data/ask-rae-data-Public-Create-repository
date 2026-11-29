@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generatedAt": "2026-11-28T18:57:29.715Z",
+  "generatedAt": "2026-11-29T19:15:23.968Z",
   "companiesChecked": 157,
   "companiesWorking": 107,
-  "rawJobs": 21882,
-  "adminJobs": 56,
+  "rawJobs": 21893,
+  "adminJobs": 55,
   "dropped": {
-   "notAdmin": 21767,
+   "notAdmin": 21779,
    "notUS": 42,
    "old": 14,
    "dup": 3
@@ -17,7 +17,7 @@
    "source": "Ashby",
    "company": "Cohere",
    "ok": true,
-   "openJobs": 121
+   "openJobs": 122
   },
   {
    "source": "Ashby",
@@ -59,7 +59,7 @@
    "source": "Ashby",
    "company": "OpenAI",
    "ok": true,
-   "openJobs": 876
+   "openJobs": 877
   },
   {
    "source": "Ashby",
@@ -161,7 +161,7 @@
    "source": "Greenhouse",
    "company": "Brex",
    "ok": true,
-   "openJobs": 266
+   "openJobs": 262
   },
   {
    "source": "Greenhouse",
@@ -213,13 +213,13 @@
    "source": "Greenhouse",
    "company": "Coinbase",
    "ok": true,
-   "openJobs": 256
+   "openJobs": 257
   },
   {
    "source": "Greenhouse",
    "company": "Databricks",
    "ok": true,
-   "openJobs": 888
+   "openJobs": 889
   },
   {
    "source": "Greenhouse",
@@ -255,7 +255,7 @@
    "source": "Greenhouse",
    "company": "Elastic",
    "ok": true,
-   "openJobs": 371
+   "openJobs": 376
   },
   {
    "source": "Greenhouse",
@@ -337,7 +337,7 @@
    "source": "Greenhouse",
    "company": "HubSpot",
    "ok": true,
-   "openJobs": 141
+   "openJobs": 140
   },
   {
    "source": "Greenhouse",
@@ -419,7 +419,7 @@
    "source": "Greenhouse",
    "company": "Pinterest",
    "ok": true,
-   "openJobs": 165
+   "openJobs": 164
   },
   {
    "source": "Greenhouse",
@@ -461,7 +461,7 @@
    "source": "Greenhouse",
    "company": "Samsara",
    "ok": true,
-   "openJobs": 297
+   "openJobs": 310
   },
   {
    "source": "Greenhouse",
@@ -515,7 +515,7 @@
    "source": "Greenhouse",
    "company": "Toast",
    "ok": true,
-   "openJobs": 298
+   "openJobs": 296
   },
   {
    "source": "Greenhouse",
@@ -533,7 +533,7 @@
    "source": "Greenhouse",
    "company": "Waymo",
    "ok": true,
-   "openJobs": 354
+   "openJobs": 353
   },
   {
    "source": "Greenhouse",
@@ -551,7 +551,7 @@
    "source": "Greenhouse",
    "company": "Zocdoc",
    "ok": true,
-   "openJobs": 63
+   "openJobs": 61
   },
   {
    "source": "Greenhouse",
