@@ -218,8 +218,12 @@ async function main() {
   await writeFile("data/paid-report.json", JSON.stringify({ summary, sample }, null, 1));
   console.log(JSON.stringify(summary, null, 2));
   if (TEST) return;                                  // test runs never touch the live list
-  if (calls > 0 && errors.length && calls === errors.length) process.exit(1);
-  await writeFile(STORE, JSON.stringify({ generatedAt: summary.at, count: jobs.length, jobs }));
+  // If every API call failed (for example, the monthly quota ran out), keep the stored
+  // paid jobs as they are and still merge them below, so the live board doesn't shrink
+  // to the free sources only.
+  const allFailed = calls > 0 && errors.length && calls === errors.length;
+  if (allFailed) console.log("Every paid API call failed. Keeping stored paid jobs and merging them anyway.");
+  else await writeFile(STORE, JSON.stringify({ generatedAt: summary.at, count: jobs.length, jobs }));
 
   // Merge with today's free list. Same job from both sources counts once.
   let free = { jobs: [] };
