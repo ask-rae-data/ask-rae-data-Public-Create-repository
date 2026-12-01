@@ -1,5 +1,114 @@
 {
- "generatedAt": "2026-12-01T07:00:06.877Z",
- "featured": [],
- "post": []
+ "generatedAt": "2026-12-01T09:54:21.163Z",
+ "featured": [
+  {
+   "title": "Executive Assistant - C-suite",
+   "company": "Rithum LinkedIn Board",
+   "city": "Dallas",
+   "state": "TX",
+   "workplace": "Hybrid",
+   "payMin": 85000,
+   "payMax": 130000,
+   "posted": "2026-11-25T00:51:45",
+   "url": "https://job-boards.greenhouse.io/rithumliboard/jobs/8415819",
+   "source": "Greenhouse",
+   "level": "ea",
+   "payText": "$85K–$130K"
+  },
+  {
+   "title": "Senior Executive Assistant",
+   "company": "Citi",
+   "city": "Irving",
+   "state": "TX",
+   "workplace": "Hybrid",
+   "payMin": 81010,
+   "payMax": 105690,
+   "posted": "2026-11-23T00:00:00",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Senior-Executive-Assistant_261011546",
+   "source": "Workday",
+   "level": "senior",
+   "payText": "$81K–$106K"
+  },
+  {
+   "title": "Executive Assistant - Volvo Autonomous Solutions",
+   "company": "Volvo Group",
+   "city": "Fort Worth",
+   "state": "TX",
+   "workplace": "On-site",
+   "payMin": 83500,
+   "payMax": 103100,
+   "posted": "2026-11-24T00:00:00",
+   "url": "https://jobs.volvogroup.com/job/Fort-Worth-Executive-Assistant-Volvo-Autonomous-Solutions-TX-76104/1378339155/",
+   "source": "SuccessFactors",
+   "level": "ea",
+   "payText": "$84K–$103K"
+  }
+ ],
+ "post": [
+  {
+   "title": "Senior Executive Assistant (NYC)",
+   "company": "PubMatic",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "Hybrid",
+   "payMin": 140000,
+   "payMax": 150000,
+   "posted": "2026-11-30T14:11:47",
+   "url": "https://pubmatic.com/job/?gh_jid=5458294008",
+   "source": "Greenhouse",
+   "level": "senior"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Flagship Pioneering, Inc.",
+   "city": "Cambridge",
+   "state": "MA",
+   "workplace": "Hybrid",
+   "payMin": 88000,
+   "payMax": 145000,
+   "posted": "2026-11-30T21:17:08",
+   "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8965961002?gh_jid=8965961002",
+   "source": "Greenhouse",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant (Hybrid)",
+   "company": "CrowdStrike",
+   "city": "Redmond",
+   "state": "WA",
+   "workplace": "Hybrid",
+   "payMin": 86000,
+   "payMax": 140000,
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Executive-Assistant--Hybrid-_R31096",
+   "source": "Workday",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "IEQ Capital",
+   "city": "Los Angeles",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 100000,
+   "payMax": 130000,
+   "posted": "2026-11-30T19:17:10",
+   "url": "https://job-boards.greenhouse.io/ieqcapital/jobs/8219745003",
+   "source": "Greenhouse",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Administrative Assistant",
+   "company": "JPMorgan Chase & Co.",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "On-site",
+   "payMin": 76003,
+   "payMax": 130000,
+   "posted": "2026-11-27T21:17:21",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812065",
+   "source": "Oracle",
+   "level": "ea"
+  }
+ ]
 }

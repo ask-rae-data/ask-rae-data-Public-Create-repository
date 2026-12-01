@@ -1,16 +1,69 @@
 {
- "checkedAt": "2026-12-01T07:00:06.739Z",
- "checked": 51,
- "closed": 0,
+ "checkedAt": "2026-12-01T09:54:20.845Z",
+ "checked": 2205,
+ "closed": 7,
  "applied": true,
  "tally": {
-  "unknown: page 403": 3,
-  "open: ashby": 10,
-  "open: greenhouse": 16,
-  "open: page ok": 14,
-  "unknown: page needs javascript": 3,
-  "open: smartrecruiters": 4,
+  "unknown: page needs javascript": 676,
+  "open: greenhouse": 161,
+  "open: smartrecruiters": 41,
+  "open: page ok": 677,
+  "unknown: workday 429": 510,
+  "open: ashby": 85,
+  "open: workday": 14,
+  "closed: page 410": 4,
+  "unknown: page 403": 22,
+  "unknown: page 500": 5,
+  "closed: page says closed": 1,
+  "open: page has apply button": 3,
+  "unknown: workday 403": 2,
+  "unknown: ashby board": 1,
+  "closed: ashby not listed": 1,
+  "closed: redirected to not-found": 1,
   "unknown: timeout": 1
  },
- "removed": []
+ "removed": [
+  {
+   "title": "Clinic Receptionist",
+   "company": "Dutchess County SPCA, Inc",
+   "url": "https://dutchesscountyspcainc.applytojob.com/apply/Ustd2cgcAg/Clinic-Receptionist",
+   "why": "page 410"
+  },
+  {
+   "title": "EXECUTIVE ASSISTANT I-SES - 64030636 (PENDING RECLASS)",
+   "company": "State of Florida",
+   "url": "https://jobs.myflorida.com/job/FT-WALTON-BCH-EXECUTIVE-ASSISTANT-I-SES-64030636-%28PENDING-RECLASS%29-FL-32548/1453366700/",
+   "why": "page says: position is no longer"
+  },
+  {
+   "title": "Administrative Assistant 3 [Sunnyvale, CA]",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006424112/Administrative-Assistant-3-Sunnyvale-CA",
+   "why": "page 410"
+  },
+  {
+   "title": "Executive Administrative Assistant",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006424061/Executive-Administrative-Assistant",
+   "why": "page 410"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006424060/Executive-Assistant",
+   "why": "page 410"
+  },
+  {
+   "title": "Executive Assistant to the Founders",
+   "company": "Sentis",
+   "url": "https://jobs.ashbyhq.com/sentis/bc675bd3-4a82-4adb-a41b-784288089cda",
+   "why": "ashby not listed"
+  },
+  {
+   "title": "Executive Assistant to the CIO",
+   "company": "UMass Boston",
+   "url": "https://careers.pageuppeople.com/822/boston/en-us/job/530462/executive-assistant-to-the-cio",
+   "why": "redirected to not-found"
+  }
+ ]
 }
