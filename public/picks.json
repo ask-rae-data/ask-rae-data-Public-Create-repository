@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:54:21.163Z",
+ "generatedAt": "2026-12-02T09:03:59.186Z",
  "featured": [
   {
    "title": "Executive Assistant - C-suite",
@@ -98,16 +98,16 @@
    "level": "ea"
   },
   {
-   "title": "Executive Administrative Assistant",
-   "company": "JPMorgan Chase & Co.",
+   "title": "Executive Assistant",
+   "company": "Horizon Media",
    "city": "New York",
    "state": "NY",
-   "workplace": "On-site",
-   "payMin": 76003,
-   "payMax": 130000,
-   "posted": "2026-11-27T21:17:21",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812065",
-   "source": "Oracle",
+   "workplace": "Hybrid",
+   "payMin": 80000,
+   "payMax": 120000,
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Executive-Assistant_R0017778",
+   "source": "Workday",
    "level": "ea"
   }
  ]

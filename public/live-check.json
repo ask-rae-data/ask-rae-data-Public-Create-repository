@@ -1,69 +1,234 @@
 {
- "checkedAt": "2026-12-01T09:54:20.845Z",
- "checked": 2205,
- "closed": 7,
+ "checkedAt": "2026-12-02T09:03:58.730Z",
+ "checked": 2135,
+ "closed": 34,
  "applied": true,
  "tally": {
-  "unknown: page needs javascript": 676,
-  "open: greenhouse": 161,
-  "open: smartrecruiters": 41,
-  "open: page ok": 677,
-  "unknown: workday 429": 510,
-  "open: ashby": 85,
-  "open: workday": 14,
-  "closed: page 410": 4,
-  "unknown: page 403": 22,
-  "unknown: page 500": 5,
-  "closed: page says closed": 1,
+  "open: ashby": 82,
+  "open: greenhouse": 153,
+  "closed: greenhouse 404": 8,
+  "open: page ok": 656,
+  "open: smartrecruiters": 39,
+  "unknown: page needs javascript": 648,
+  "closed: smartrecruiters inactive": 2,
+  "unknown: workday 429": 441,
+  "open: workday": 51,
+  "closed: page 410": 12,
+  "unknown: page 500": 2,
+  "closed: redirected to not-found": 3,
+  "unknown: page 403": 8,
+  "unknown: workday 403": 15,
+  "closed: page 404": 6,
   "open: page has apply button": 3,
-  "unknown: workday 403": 2,
+  "closed: ashby not listed": 3,
+  "unknown: workday 422": 1,
   "unknown: ashby board": 1,
-  "closed: ashby not listed": 1,
-  "closed: redirected to not-found": 1,
   "unknown: timeout": 1
  },
  "removed": [
   {
-   "title": "Clinic Receptionist",
-   "company": "Dutchess County SPCA, Inc",
-   "url": "https://dutchesscountyspcainc.applytojob.com/apply/Ustd2cgcAg/Clinic-Receptionist",
+   "title": "Executive Assistant ",
+   "company": "ARCO Companies",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4526725009",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Executive Assistant Administration",
+   "company": "Northwestern Memorial Healthcare",
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164353204-executive-assistant-administration",
+   "why": "smartrecruiters inactive"
+  },
+  {
+   "title": "Administrative Assistant and Marketing Support",
+   "company": "Palm Aire Professional Services",
+   "url": "https://join.com/companies/palmaireprofessionalservices/16994167-administrative-assistant-and-marketing-support",
    "why": "page 410"
   },
   {
-   "title": "EXECUTIVE ASSISTANT I-SES - 64030636 (PENDING RECLASS)",
-   "company": "State of Florida",
-   "url": "https://jobs.myflorida.com/job/FT-WALTON-BCH-EXECUTIVE-ASSISTANT-I-SES-64030636-%28PENDING-RECLASS%29-FL-32548/1453366700/",
-   "why": "page says: position is no longer"
+   "title": "Medical Receptionist",
+   "company": "ConvenientMD",
+   "url": "https://job-boards.greenhouse.io/convenientmd/jobs/5495603008",
+   "why": "greenhouse 404"
   },
   {
-   "title": "Administrative Assistant 3 [Sunnyvale, CA]",
-   "company": "Aston Carter",
-   "url": "https://careers.astoncarter.com/us/en/job/JP-006424112/Administrative-Assistant-3-Sunnyvale-CA",
+   "title": "Administrative Assistant",
+   "company": "Covenant Living",
+   "url": "https://careers.covliving.org/global/en/job/R0031166-2026/Administrative-Assistant",
    "why": "page 410"
   },
   {
-   "title": "Executive Administrative Assistant",
-   "company": "Aston Carter",
-   "url": "https://careers.astoncarter.com/us/en/job/JP-006424061/Executive-Administrative-Assistant",
+   "title": "Administrative Assistant",
+   "company": "DAVITA",
+   "url": "https://careers.davita.com/job/R0488186/Administrative-Assistant",
    "why": "page 410"
   },
   {
    "title": "Executive Assistant",
-   "company": "Aston Carter",
-   "url": "https://careers.astoncarter.com/us/en/job/JP-006424060/Executive-Assistant",
+   "company": "Future Standard",
+   "url": "https://job-boards.greenhouse.io/futurestandard/jobs/8842275002",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Childcare Administrative Assistant",
+   "company": "Valparaiso YMCA",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4676299",
+   "why": "redirected to not-found"
+  },
+  {
+   "title": "Executive Assistant, Founder's Office",
+   "company": "Jobgether",
+   "url": "https://jobs.lever.co/jobgether/41b93c0e-d7d6-4f43-9615-2730ac87707a",
+   "why": "page 404"
+  },
+  {
+   "title": "Executive Business Partner",
+   "company": "Jobgether",
+   "url": "https://jobs.lever.co/jobgether/26be31b9-fd86-4234-a019-5d28bf5f5503",
+   "why": "page 404"
+  },
+  {
+   "title": "Marketing Executive Assistant",
+   "company": "Osage Casino",
+   "url": "https://careers-osagecasino.icims.com/jobs/7837/marketing-executive-assistant/job",
    "why": "page 410"
   },
   {
-   "title": "Executive Assistant to the Founders",
-   "company": "Sentis",
-   "url": "https://jobs.ashbyhq.com/sentis/bc675bd3-4a82-4adb-a41b-784288089cda",
+   "title": "Administrative Assistant",
+   "company": "Emerald Transformer",
+   "url": "https://emeraldtransformer.pinpointhq.com/en/postings/099fb9ca-7b8c-4676-bdba-969670caff4a",
+   "why": "page 404"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Mission Produce",
+   "url": "https://missionproduce.hire.trakstar.com/jobs/fk0zapj/",
+   "why": "page 404"
+  },
+  {
+   "title": "Administrative Assistant ",
+   "company": "Guidepost Montessori",
+   "url": "https://job-boards.greenhouse.io/guidepostmontessori/jobs/8401040",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Senior Executive Assistant",
+   "company": "Siemens",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530292",
+   "why": "page 404"
+  },
+  {
+   "title": "Remote Public Administrative Services Manager",
+   "company": "Turing Enterprise Inc.",
+   "url": "https://jobs.workable.com/view/a6mtFTtP3DnWh7N7m8Lx5B/remote-public-administrative-services-manager-in-san-francisco-at-turing-enterprise-inc.",
+   "why": "page 410"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Council Capital",
+   "url": "https://jobs.ashbyhq.com/council-capital/94e99557-d7ed-4247-8ecd-da73bfc9ba16",
    "why": "ashby not listed"
   },
   {
-   "title": "Executive Assistant to the CIO",
-   "company": "UMass Boston",
-   "url": "https://careers.pageuppeople.com/822/boston/en-us/job/530462/executive-assistant-to-the-cio",
+   "title": "Business Office Manager",
+   "company": "Magnolia Health Systems",
+   "url": "https://magnoliahealthsystems.applytojob.com/apply/JX2jIvsJSw/Business-Office-Manager",
+   "why": "page 410"
+  },
+  {
+   "title": "Business Office Manager",
+   "company": "Magnolia Health Systems",
+   "url": "https://magnoliahealthsystems.applytojob.com/apply/L8C3dbkieV/Business-Office-Manager",
+   "why": "page 410"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Quantum Space",
+   "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4506798009",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006424046/Executive-Assistant",
+   "why": "page 410"
+  },
+  {
+   "title": "Administrative Assistant, Enterprise Project Delivery Office (EPDO)",
+   "company": "Atwell, LLC",
+   "url": "https://job-boards.greenhouse.io/atwellgroup/jobs/5287685007",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Office Manager",
+   "company": "City of New York",
+   "url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990016862156-office-manager",
+   "why": "smartrecruiters inactive"
+  },
+  {
+   "title": "Executive Assistant ",
+   "company": "ARCO Design/Build",
+   "url": "https://job-boards.greenhouse.io/arcodb/jobs/4488468009",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Executive Business Partner, Lead",
+   "company": "Anduril Industries",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286177007?gh_jid=5286177007",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Senior Executive Assistant",
+   "company": "Association of Fundraising Professionals (AFP)",
+   "url": "https://afp.applytojob.com/apply/9P8qa2UMer/Senior-Executive-Assistant",
+   "why": "page 410"
+  },
+  {
+   "title": "Administrative Assistant",
+   "company": "New Castle Title",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4662956",
    "why": "redirected to not-found"
+  },
+  {
+   "title": "Administrative Assistant",
+   "company": "Flatiron Construction Corp",
+   "url": "https://careers-fdcorp.icims.com/jobs/9680/administrative-assistant/job",
+   "why": "page 410"
+  },
+  {
+   "title": "Equity Administration Manager",
+   "company": "Kraken",
+   "url": "https://jobs.ashbyhq.com/kraken.com/d817b8a3-d378-486b-b315-f4a48f51faf0",
+   "why": "ashby not listed"
+  },
+  {
+   "title": "Executive Assistant and Board Liaison",
+   "company": "People Serving People",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4639307",
+   "why": "redirected to not-found"
+  },
+  {
+   "title": "Virtual Executive Assistant",
+   "company": "Team Delegate, LLC",
+   "url": "https://teamdelegate.applytojob.com/apply/FyWzeCsReF/Virtual-Executive-Assistant",
+   "why": "page 410"
+  },
+  {
+   "title": "Sales Team Administrator / Executive Assistant",
+   "company": "XYZ Reality",
+   "url": "https://jobs.ashbyhq.com/xyz-reality/da27779e-ba23-4656-9665-8e2f5285ba48",
+   "why": "ashby not listed"
+  },
+  {
+   "title": "Sales Administrative Assistant",
+   "company": "LifeWorks Wellness Center",
+   "url": "https://lifeworkswellnesscenter.applytojob.com/apply/NL21yXsE4B/Sales-Administrative-Assistant",
+   "why": "page 410"
+  },
+  {
+   "title": "AUTOMOTIVE SERVICE DEPARTMENT ADMINISTRATIVE ASSISTANT",
+   "company": "Performance Ford of Somerville",
+   "url": "https://careers.hireology.com/performancefordofeasthanoverllc/2921996/description",
+   "why": "page 404"
   }
  ]
 }
