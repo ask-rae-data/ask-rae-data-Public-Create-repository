@@ -1,13 +1,13 @@
 {
  "summary": {
   "mode": "full",
-  "at": "2026-12-02T09:02:45.318Z",
+  "at": "2026-12-03T13:25:30.577Z",
   "endpoint": "https://active-jobs-db.p.rapidapi.com/active-ats",
   "probes": [],
   "calls": 15,
   "raw": 0,
   "keptThisRun": 0,
-  "storeTotal": 2203,
+  "storeTotal": 2080,
   "errors": [
    "Executive Assistant @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
    "Chief of Staff @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
