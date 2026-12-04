@@ -156,7 +156,8 @@ async function renderPass(targets, titleOf, result) {
   let chromium;
   try { ({ chromium } = await import("playwright")); } catch { console.log("Playwright not installed; skipping browser pass."); return 0; }
   let browser;
-  try { browser = await chromium.launch(); } catch (e) { console.log("Browser would not start:", e.message); return 0; }
+  try { browser = await chromium.launch({ channel: "chrome" }); }
+  catch { try { browser = await chromium.launch(); } catch (e) { console.log("Browser would not start:", e.message); return 0; } }
   const ctx = await browser.newContext({ userAgent: BROWSER_UA });
   const started = Date.now();
   let i = 0, done = 0;

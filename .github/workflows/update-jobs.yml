@@ -68,9 +68,11 @@ jobs:
       - name: Install a headless browser for the link check
         if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
-        run: |
-          npm install --no-save --no-package-lock playwright@1.49.1
-          npx playwright install --with-deps chromium
+        timeout-minutes: 5
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+        # GitHub's runners already have Google Chrome; the check uses it, so nothing else to install.
+        run: npm install --no-save --no-package-lock playwright@1.49.1
       - name: Remove closed, expired, or unconfirmed older postings
         if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
