@@ -17,9 +17,12 @@ import { readFile, writeFile } from "node:fs/promises";
 const JOBS = "public/jobs.json";
 const STORE = "data/paid.json";
 const CONCURRENCY = 12;
-const WORKDAY_CONCURRENCY = 3;
+const WORKDAY_CONCURRENCY = 2;
 const RENDER_CONCURRENCY = 6;
-const RENDER_BUDGET_MS = 20 * 60e3;
+const PASS1_BUDGET_MS = 12 * 60e3;   // hard stop for direct checks
+const RENDER_BUDGET_MS = 14 * 60e3;  // hard stop for the browser pass
+const T0 = Date.now();
+const pass1Over = () => Date.now() - T0 > PASS1_BUDGET_MS;
 const TIMEOUT = 15000;
 const STALE_DAYS = Number(process.env.STALE_DAYS || 14);
 const UA = "Mozilla/5.0 (compatible; AskRAE-LinkCheck/1.1; +https://rhondaaugustus.com/admin-job-board.html)";
@@ -48,12 +51,12 @@ async function get(url, opts = {}) {
 }
 
 // Retries "slow down" and temporary server errors with growing waits.
-async function getRetry(url, opts = {}, tries = 4) {
+async function getRetry(url, opts = {}, tries = 3) {
   let r;
   for (let k = 0; k < tries; k++) {
     r = await get(url, opts);
-    if (![429, 502, 503, 504].includes(r.status)) return r;
-    const wait = Number(r.headers.get("retry-after")) * 1000 || [2000, 5000, 12000, 20000][k];
+    if (![429, 502, 503, 504].includes(r.status) || k === tries - 1 || pass1Over()) return r;
+    const wait = Math.min(Number(r.headers.get("retry-after")) * 1000 || [2000, 6000][k] || 6000, 8000);
     await sleep(wait);
   }
   return r;
@@ -99,7 +102,7 @@ async function check(url, title) {
         const tenant = host.split(".")[0];
         const site = parts[ji - 1];
         const api = `https://${host}/wday/cxs/${tenant}/${site}/job/${parts.slice(ji + 1).join("/")}`;
-        const r = await getRetry(api, { json: true }, 5);
+        const r = await getRetry(api, { json: true }, 3);
         if (r.status === 404 || r.status === 410) return ["closed", "workday 404"];
         if (r.ok) { const d = await r.json().catch(() => null); return d && d.jobPostingInfo ? ["open", "workday"] : ["unknown", "workday no info"]; }
         return ["unknown", "workday " + r.status];
@@ -165,8 +168,9 @@ async function renderPass(targets, titleOf, result) {
     while (i < targets.length && Date.now() - started < RENDER_BUDGET_MS) {
       const url = targets[i++];
       const page = await ctx.newPage();
+      const hard = setTimeout(() => page.close().catch(() => {}), 50000);  // never let one page hang the run
       try {
-        const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
+        const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 25000 });
         if (resp && (resp.status() === 404 || resp.status() === 410)) { result.set(url, ["closed", "browser " + resp.status()]); continue; }
         await page.waitForLoadState("networkidle", { timeout: 12000 }).catch(() => {});
         await sleep(1500);
@@ -179,6 +183,7 @@ async function renderPass(targets, titleOf, result) {
       } catch (e) {
         result.set(url, ["unknown", "browser: " + (/timeout/i.test(e.message) ? "timeout" : "error")]);
       } finally {
+        clearTimeout(hard);
         done++;
         await page.close().catch(() => {});
       }
@@ -191,7 +196,7 @@ async function renderPass(targets, titleOf, result) {
 
 async function runPool(list, n, fn) {
   let i = 0;
-  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) { const x = list[i++]; await fn(x); } }));
+  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length && !pass1Over()) { const x = list[i++]; await fn(x); } }));
 }
 
 const data = JSON.parse(await readFile(JOBS, "utf8"));
@@ -200,19 +205,22 @@ const titleOf = new Map(jobs.map(j => [j.url, j.title]));
 const postedOf = new Map(jobs.map(j => [j.url, j.posted]));
 const urls = [...new Set(jobs.map(j => j.url).filter(Boolean))];
 const result = new Map();
+for (const u of urls) result.set(u, ["unknown", "not checked (time limit)"]);
 
 // Pass 1. Workday gets its own slow lane so it doesn't rate-limit us.
 const wd = urls.filter(isWorkday), rest = urls.filter(u => !isWorkday(u));
 await Promise.all([
-  runPool(wd, WORKDAY_CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); await sleep(250); }),
+  runPool(wd, WORKDAY_CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); await sleep(600); }),
   runPool(rest, CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); }),
 ]);
 
 // Pass 2 for anything we couldn't judge from raw HTML (oldest first, since those matter most).
 const toRender = urls
-  .filter(u => result.get(u)[0] === "unknown" && !/^workday/.test(result.get(u)[1]))
+  .filter(u => result.get(u)[0] === "unknown" && !isWorkday(u))
   .sort((a, b) => (Date.parse(postedOf.get(a) || 0) || 0) - (Date.parse(postedOf.get(b) || 0) || 0));
+console.log(`Pass 1 done in ${Math.round((Date.now() - T0) / 1000)}s; ${toRender.length} pages go to the browser.`);
 const rendered = await renderPass(toRender, titleOf, result);
+console.log(`Browser pass done; total ${Math.round((Date.now() - T0) / 1000)}s.`);
 
 const ageDays = u => { const p = Date.parse(postedOf.get(u) || ""); return isNaN(p) ? 0 : (Date.now() - p) / 864e5; };
 const closed = urls.filter(u => result.get(u)[0] === "closed");
