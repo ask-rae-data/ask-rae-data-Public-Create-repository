@@ -1,217 +1,175 @@
 {
- "checkedAt": "2026-12-03T13:26:40.744Z",
- "checked": 2025,
- "closed": 31,
+ "checkedAt": "2026-12-04T10:45:48.074Z",
+ "checked": 1911,
+ "closed": 24,
  "applied": true,
  "tally": {
-  "open: greenhouse": 149,
-  "open: ashby": 79,
-  "unknown: page needs javascript": 598,
-  "open: smartrecruiters": 35,
-  "open: page ok": 606,
-  "closed: greenhouse 404": 5,
-  "unknown: workday 429": 453,
-  "open: workday": 27,
-  "closed: page 410": 13,
-  "unknown: page 403": 28,
-  "closed: redirected to not-found": 5,
-  "closed: page says closed": 2,
+  "open: greenhouse": 137,
+  "open: ashby": 72,
+  "open: page ok": 576,
+  "unknown: page needs javascript": 583,
+  "open: smartrecruiters": 32,
+  "unknown: workday 429": 420,
+  "open: workday": 32,
+  "closed: ashby not listed": 3,
+  "closed: greenhouse 404": 4,
+  "closed: page 410": 8,
+  "closed: page 404": 4,
   "unknown: page 500": 2,
-  "unknown: workday 403": 8,
-  "closed: smartrecruiters inactive": 3,
-  "closed: page 404": 3,
-  "unknown: timeout": 3,
-  "unknown: page 504": 1,
+  "unknown: workday 403": 18,
+  "unknown: page 403": 8,
+  "unknown: timeout": 2,
+  "closed: workday 404": 3,
   "open: page has apply button": 3,
-  "unknown: workday 422": 1,
-  "unknown: ashby board": 1
+  "closed: redirected to not-found": 1,
+  "unknown: ashby board": 1,
+  "closed: smartrecruiters inactive": 1,
+  "unknown: workday 502": 1
  },
  "removed": [
   {
-   "title": "Copy of Executive Assistant",
-   "company": "The Economist Group",
-   "url": "https://job-boards.eu.greenhouse.io/theeconomistgroup/jobs/5055213101",
-   "why": "greenhouse 404"
+   "title": "Executive Assistant - Private Equity",
+   "company": "Council Capital",
+   "url": "https://jobs.ashbyhq.com/council-capital/22481a63-95c0-4b76-a342-7f485e1d78c1",
+   "why": "ashby not listed"
   },
   {
    "title": "Virtual Administrative Assistant",
    "company": "DLN Consulting Group",
-   "url": "https://jobs.workable.com/view/pACQZwT2t5MF6ot3Bpsxta/hybrid-virtual-administrative-assistant-in-atlanta-at-dln-consulting-group",
+   "url": "https://jobs.workable.com/view/kTF7zkMnXV7ufo9hVmAZQ6/hybrid-virtual-administrative-assistant-in-sacramento-at-dln-consulting-group",
    "why": "page 410"
   },
   {
-   "title": "EA to Chief of Staff",
-   "company": "Oner Active",
-   "url": "https://oneractive.teamtailor.com/jobs/8810254-ea-to-chief-of-staff",
-   "why": "page says: position is no longer"
-  },
-  {
-   "title": "Executive Assistant & Office Manager",
-   "company": "Adventures by Dawn LLC",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4427699",
-   "why": "redirected to not-found"
-  },
-  {
-   "title": "Office Manager- West Chester",
-   "company": "Helping Hands Family",
-   "url": "https://job-boards.greenhouse.io/helpinghandsfamily/jobs/4525315009",
+   "title": "Chief of Staff to the President",
+   "company": "SecurityScorecard",
+   "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8423133",
    "why": "greenhouse 404"
-  },
-  {
-   "title": "Dental Office Manager",
-   "company": "DOCS Health",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4467023",
-   "why": "redirected to not-found"
   },
   {
    "title": "Administrative Assistant",
-   "company": "Almstead Tree and Shrub Care",
-   "url": "https://jobs.workable.com/view/w8shzGPKqyRDnuqLEcqAsY/administrative-assistant-in-new-rochelle-at-almstead-tree-and-shrub-care",
-   "why": "page 410"
-  },
-  {
-   "title": "Sr Administrative Assistant",
-   "company": "RR Donnelley",
-   "url": "https://jobs.smartrecruiters.com/RRDonnelley/744000163537619-sr-administrative-assistant-",
-   "why": "smartrecruiters inactive"
-  },
-  {
-   "title": "Administrative Assistant – Technology & Operations Support",
-   "company": "Brown Missionary Baptist Church",
-   "url": "https://careers.hireology.com/brownmissionarybaptistchurch/2942090/description",
+   "company": "Insperity",
+   "url": "https://insperity.avature.net/en_US/careers/JobDetail/Dallas-Texas-United-States-Administrative-Assistant/22309",
    "why": "page 404"
   },
   {
-   "title": "Senior Executive Assistant",
-   "company": "Crunchyroll, LLC",
-   "url": "https://boards.greenhouse.io/crunchyroll/jobs/8400564?gh_jid=8400564",
-   "why": "greenhouse 404"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Mercy Medical Center Merced",
-   "url": "https://careers-commonspirit.icims.com/jobs/509990/executive-assistant/job",
+   "title": "Executive Assistant III",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006431635/Executive-Assistant-III",
    "why": "page 410"
   },
   {
-   "title": "HR Administrative Assistant",
-   "company": "DLN Consulting Group",
-   "url": "https://jobs.workable.com/view/4cigwkHvVaMcPis2AkriwR/remote-hr-administrative-assistant-in-boise-at-dln-consulting-group",
+   "title": "Administrative Assistant",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006431872/Administrative-Assistant",
    "why": "page 410"
   },
   {
-   "title": "Administrative Assistant I - Progressive Care Unit",
-   "company": "Confluence Health",
-   "url": "https://careers.confluencehealth.org/jobs/21572",
+   "title": "Administrative Assistant",
+   "company": "Jobgether",
+   "url": "https://jobs.lever.co/jobgether/79fa3904-aa36-4d9a-9302-f21c2e4a703c",
    "why": "page 404"
   },
   {
-   "title": "Receptionist",
-   "company": "Tyson & Mendes LLP",
-   "url": "https://job-boards.greenhouse.io/tysonmendesllp/jobs/5487263008",
+   "title": "Senior Executive Assistant to CEO ",
+   "company": "Attention Arc",
+   "url": "https://job-boards.greenhouse.io/attentionarc/jobs/8407403",
    "why": "greenhouse 404"
   },
   {
-   "title": "Executive Assistant",
-   "company": "NetApp, Inc.",
-   "url": "https://jobs.netapp.com/job/Wichita-Executive-Assistant-KS-67208/1452416700/",
-   "why": "page says: position is no longer"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Red Bull",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000162160809-executive-assistant-",
-   "why": "smartrecruiters inactive"
-  },
-  {
-   "title": "Executive Assistant and Project Coordinator III",
-   "company": "Kenneth Copeland Ministries",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4670008",
-   "why": "redirected to not-found"
+   "title": "Executive Assistant to VPGM of Elevance",
+   "company": "CVS Health",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Executive-Assistant-to-VPGM-of-Elevance_R1100905-1",
+   "why": "workday 404"
   },
   {
    "title": "Executive Assistant",
    "company": "Aston Carter",
-   "url": "https://careers.astoncarter.com/us/en/job/JP-006427249/Executive-Assistant",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006433370/Executive-Assistant",
    "why": "page 410"
   },
   {
-   "title": "Administrative Assistant",
-   "company": "DLN Consulting Group",
-   "url": "https://jobs.workable.com/view/bJzLZ1MgnLqjsbjmq1JEfk/remote-administrative-assistant-in-boise-at-dln-consulting-group",
+   "title": "Executive Assistant",
+   "company": "The Mitre Corporation",
+   "url": "https://careers.mitre.org/us/en/job/R118072/Executive-Assistant",
    "why": "page 410"
   },
   {
-   "title": "General Administration Manager",
-   "company": "IntelliPro Group Inc.",
-   "url": "https://intellipro.applytojob.com/apply/GNpKn11GLt/General-Administration-Manager",
+   "title": "Executive Assistant",
+   "company": "Graco inc.",
+   "url": "https://jobs.workable.com/view/5rQNEdyoRbmS9jRExdHEYE/remote-executive-assistant-in-united-states-at-graco-inc.",
    "why": "page 410"
   },
   {
-   "title": "Administrative Coordinator",
-   "company": "IntelliPro Group Inc.",
-   "url": "https://intellipro.applytojob.com/apply/U5xnoCti3U/Administrative-Coordinator",
-   "why": "page 410"
-  },
-  {
-   "title": "Administrative Coordinator",
-   "company": "Family Health Medical Services, PLLC",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666954",
-   "why": "redirected to not-found"
-  },
-  {
-   "title": "Administrative Assistant I",
-   "company": "DM Clinical Research",
-   "url": "https://dmclinicalresearch.applytojob.com/apply/wJXAnqCntJ/Administrative-Assistant-I",
-   "why": "page 410"
-  },
-  {
-   "title": "Chief of Staff to CEO",
-   "company": "project44",
-   "url": "https://job-boards.greenhouse.io/project44/jobs/8374848",
+   "title": "Executive Assistant, CRO and VP of Growth",
+   "company": "Apollo.io",
+   "url": "https://job-boards.greenhouse.io/apolloio/jobs/6265871004",
    "why": "greenhouse 404"
   },
   {
-   "title": "Chief of Staff",
-   "company": "Another Source",
-   "url": "https://careers-anothersource.icims.com/jobs/102625/chief-of-staff/job",
+   "title": "Executive Assistant 4 [Remote, EST/CST]",
+   "company": "Aston Carter",
+   "url": "https://careers.astoncarter.com/us/en/job/JP-006432437/Executive-Assistant-4-Remote-EST-CST",
    "why": "page 410"
   },
   {
-   "title": "Executive Assistant",
-   "company": "Operation Food Search",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4653352",
-   "why": "redirected to not-found"
+   "title": "Executive Assistant I",
+   "company": "Cook Children's Health Care System",
+   "url": "https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Executive-Assistant-I_JR-120348-1",
+   "why": "workday 404"
   },
   {
-   "title": "Executive Assistant to the CEO",
-   "company": "DNAM Brands",
-   "url": "https://jobs.lever.co/silhouette/f2eaf894-b67a-4d52-ad4e-2729bd717f17",
+   "title": "Executive Assistant I-Obstetrics And Gynecology Administration-Mount Sinai West-Full-time Day",
+   "company": "Mount Sinai Health Systems",
+   "url": "https://careers.mountsinai.org/jobs/3044753",
    "why": "page 404"
   },
   {
-   "title": "Deputy to the President and Chief of Staff",
-   "company": "Western Connecticut State University",
-   "url": "https://westernconnecticutstateuniversity.applytojob.com/apply/4o5pcry6Ov/Deputy-To-The-President-And-Chief-Of-Staff",
-   "why": "page 410"
+   "title": "Business Administration Manager - Natural Tunnel State Park",
+   "company": "Virginia Information Technologies Agency",
+   "url": "https://careers.pageuppeople.com/1125/cw/en-us/job/5115304/business-administration-manager-natural-tunnel-state-park",
+   "why": "redirected to not-found"
   },
   {
    "title": "Executive Assistant",
-   "company": "Tate and Lyle",
-   "url": "https://careers.tateandlyle.com/global/en/job/JREQ11459/Executive-Assistant",
-   "why": "page 410"
+   "company": "GE Aerospace",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Livonia/Executive-Assistant_R5043466",
+   "why": "workday 404"
   },
   {
-   "title": "Executive Assistant and Board Liaison",
-   "company": "People Serving People",
-   "url": "https://peopleservingpeople.applytojob.com/apply/PNFF0j6fdd/Executive-Assistant-And-Board-Liaison",
-   "why": "page 410"
+   "title": "Executive Assistant, International Product Management",
+   "company": "Amazon",
+   "url": "https://www.amazon.jobs/en/jobs/10607046",
+   "why": "page 404"
   },
   {
-   "title": "Associate Director, Strategy and Operations (Chief of Staff) Irvine, CA",
-   "company": "AbbVie",
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016618286-associate-director-strategy-and-operations-chief-of-staff-irvine-ca",
+   "title": "Executive Assistant",
+   "company": "Yondr",
+   "url": "https://jobs.ashbyhq.com/yondr/17de5c46-3a46-4a09-b842-bbae9c861a97",
+   "why": "ashby not listed"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "ServiceNow",
+   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160981159-executive-assistant",
    "why": "smartrecruiters inactive"
+  },
+  {
+   "title": "Principal, Chief of Staff",
+   "company": "Hut 8",
+   "url": "https://job-boards.greenhouse.io/hut8/jobs/5457213008",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Chief of Staff to the Founders",
+   "company": "Sentis",
+   "url": "https://jobs.ashbyhq.com/sentis/a744be11-1492-4c0a-bb1d-4fcfaf04110e",
+   "why": "ashby not listed"
+  },
+  {
+   "title": "Administrative Coordinator",
+   "company": "Preferred Reports",
+   "url": "https://careers.acrisure.com/us/en/job/AOAHVUSJR114488EXTERNALENUS/Administrative-Coordinator",
+   "why": "page 410"
   }
  ]
 }
