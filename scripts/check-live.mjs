@@ -22,7 +22,9 @@ const RENDER_CONCURRENCY = 6;
 const PASS1_BUDGET_MS = 12 * 60e3;   // hard stop for direct checks
 const RENDER_BUDGET_MS = 14 * 60e3;  // hard stop for the browser pass
 const T0 = Date.now();
+const WORKDAY_BUDGET_MS = 26 * 60e3; // Workday is slow (rate limits); it keeps going during the browser pass
 const pass1Over = () => Date.now() - T0 > PASS1_BUDGET_MS;
+const workdayOver = () => Date.now() - T0 > WORKDAY_BUDGET_MS;
 const TIMEOUT = 15000;
 const STALE_DAYS = Number(process.env.STALE_DAYS || 14);
 const UA = "Mozilla/5.0 (compatible; AskRAE-LinkCheck/1.1; +https://rhondaaugustus.com/admin-job-board.html)";
@@ -55,7 +57,7 @@ async function getRetry(url, opts = {}, tries = 3) {
   let r;
   for (let k = 0; k < tries; k++) {
     r = await get(url, opts);
-    if (![429, 502, 503, 504].includes(r.status) || k === tries - 1 || pass1Over()) return r;
+    if (![429, 502, 503, 504].includes(r.status) || k === tries - 1 || workdayOver()) return r;
     const wait = Math.min(Number(r.headers.get("retry-after")) * 1000 || [2000, 6000][k] || 6000, 8000);
     await sleep(wait);
   }
@@ -194,9 +196,9 @@ async function renderPass(targets, titleOf, result) {
   return done;
 }
 
-async function runPool(list, n, fn) {
+async function runPool(list, n, fn, over = pass1Over) {
   let i = 0;
-  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length && !pass1Over()) { const x = list[i++]; await fn(x); } }));
+  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length && !over()) { const x = list[i++]; await fn(x); } }));
 }
 
 const data = JSON.parse(await readFile(JOBS, "utf8"));
@@ -209,10 +211,10 @@ for (const u of urls) result.set(u, ["unknown", "not checked (time limit)"]);
 
 // Pass 1. Workday gets its own slow lane so it doesn't rate-limit us.
 const wd = urls.filter(isWorkday), rest = urls.filter(u => !isWorkday(u));
-await Promise.all([
-  runPool(wd, WORKDAY_CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); await sleep(600); }),
-  runPool(rest, CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); }),
-]);
+// Oldest Workday postings first, since those are the ones removed if unconfirmed.
+wd.sort((a, b) => (Date.parse(postedOf.get(a) || 0) || 0) - (Date.parse(postedOf.get(b) || 0) || 0));
+const workdayLane = runPool(wd, WORKDAY_CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); await sleep(600); }, workdayOver);
+await runPool(rest, CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); });
 
 // Pass 2 for anything we couldn't judge from raw HTML (oldest first, since those matter most).
 const toRender = urls
@@ -221,6 +223,8 @@ const toRender = urls
 console.log(`Pass 1 done in ${Math.round((Date.now() - T0) / 1000)}s; ${toRender.length} pages go to the browser.`);
 const rendered = await renderPass(toRender, titleOf, result);
 console.log(`Browser pass done; total ${Math.round((Date.now() - T0) / 1000)}s.`);
+await workdayLane;
+console.log(`Workday lane done; total ${Math.round((Date.now() - T0) / 1000)}s.`);
 
 const ageDays = u => { const p = Date.parse(postedOf.get(u) || ""); return isNaN(p) ? 0 : (Date.now() - p) / 864e5; };
 const closed = urls.filter(u => result.get(u)[0] === "closed");
