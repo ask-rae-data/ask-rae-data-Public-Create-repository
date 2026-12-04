@@ -1,14 +1,29 @@
 // Removes job postings that are closed, expired, or no longer on the employer's site.
-// Runs after the daily fetch. A posting is removed only on clear evidence (the employer's
-// system says it does not exist, or the page says the job is closed). Anything uncertain
-// (timeouts, blocked requests, server errors) is kept.
+// Runs after the daily fetch.
+//
+// Pass 1 asks each employer's system directly (Workday, Greenhouse, Ashby, SmartRecruiters
+// APIs) or loads the page. Workday is paced and retried, because hitting it too fast returns
+// "429 too many requests" and leaves the posting unchecked.
+// Pass 2 opens pages that need JavaScript (ADP, Paycom, UKG, iCIMS, Oracle...) in a real
+// headless browser and reads what a visitor would see.
+// Then:
+//   - closed (clear evidence)                         -> removed
+//   - could not be confirmed open AND older than STALE_DAYS -> removed
+//   - could not be confirmed open but recent          -> kept (benefit of the doubt)
+// Safety: if the checks themselves look broken (too many "closed", or too few confirmed open),
+// nothing is removed.
 import { readFile, writeFile } from "node:fs/promises";
 
 const JOBS = "public/jobs.json";
 const STORE = "data/paid.json";
-const CONCURRENCY = 16;
+const CONCURRENCY = 12;
+const WORKDAY_CONCURRENCY = 3;
+const RENDER_CONCURRENCY = 6;
+const RENDER_BUDGET_MS = 20 * 60e3;
 const TIMEOUT = 15000;
-const UA = "Mozilla/5.0 (compatible; AskRAE-LinkCheck/1.0; +https://rhondaaugustus.com/admin-job-board.html)";
+const STALE_DAYS = Number(process.env.STALE_DAYS || 14);
+const UA = "Mozilla/5.0 (compatible; AskRAE-LinkCheck/1.1; +https://rhondaaugustus.com/admin-job-board.html)";
+const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
 const CLOSED_TEXT = [
   "no longer available", "no longer accepting applications", "position has been filled",
@@ -16,7 +31,13 @@ const CLOSED_TEXT = [
   "this position has been closed", "job is closed", "job has been closed", "requisition is no longer",
   "job not found", "the job you are looking for", "posting is no longer", "this job is no longer",
   "position is no longer", "page you requested could not be found", "no longer open",
+  "job is not available", "job is no longer posted", "this job posting is no longer", "has been filled",
+  "this opening is closed", "sorry, this job", "the position you are looking for", "job you requested",
+  "is not currently accepting", "job does not exist", "posting has been removed",
 ];
+const APPLY_TEXT = /apply now|apply for this job|apply to this job|submit (your )?application|start application|apply online|\bapply\b/;
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function get(url, opts = {}) {
   const ctl = new AbortController();
@@ -26,11 +47,23 @@ async function get(url, opts = {}) {
   } finally { clearTimeout(t); }
 }
 
+// Retries "slow down" and temporary server errors with growing waits.
+async function getRetry(url, opts = {}, tries = 4) {
+  let r;
+  for (let k = 0; k < tries; k++) {
+    r = await get(url, opts);
+    if (![429, 502, 503, 504].includes(r.status)) return r;
+    const wait = Number(r.headers.get("retry-after")) * 1000 || [2000, 5000, 12000, 20000][k];
+    await sleep(wait);
+  }
+  return r;
+}
+
 const ashbyCache = new Map();
 async function ashbyIds(org) {
   if (!ashbyCache.has(org)) {
     ashbyCache.set(org, (async () => {
-      const r = await get(`https://api.ashbyhq.com/posting-api/job-board/${org}`, { json: true });
+      const r = await getRetry(`https://api.ashbyhq.com/posting-api/job-board/${org}`, { json: true });
       if (!r.ok) return null;
       const d = await r.json();
       return new Set((d.jobs || []).map(j => j.id));
@@ -39,20 +72,34 @@ async function ashbyIds(org) {
   return ashbyCache.get(org);
 }
 
+const isWorkday = url => { try { return /myworkdayjobs\.com$|myworkdaysite\.com$/.test(new URL(url).hostname); } catch { return false; } };
+
+function judgeText(text, title) {
+  const hit = CLOSED_TEXT.find(p => text.includes(p));
+  const apply = APPLY_TEXT.test(text);
+  if (hit && !/apply now|apply for this job|submit (your )?application|start application/.test(text)) return ["closed", "page says: " + hit];
+  // The page must actually be about this job: a careers home or search page is not proof.
+  const words = String(title || "").toLowerCase().replace(/[^a-z ]/g, " ").split(/\s+/).filter(w => w.length > 3);
+  const titleOk = !words.length || words.filter(w => text.includes(w)).length >= Math.min(2, words.length);
+  if (apply && titleOk) return ["open", hit ? "page has apply button" : "page ok"];
+  if (!titleOk) return ["unknown", "job title not on page"];
+  return ["unknown", "no apply button"];
+}
+
 // Returns "open", "closed", or "unknown", plus a reason.
-async function check(url) {
+async function check(url, title) {
   let u;
   try { u = new URL(url); } catch { return ["unknown", "bad url"]; }
   const host = u.hostname, parts = u.pathname.split("/").filter(Boolean);
   try {
     // Workday: ask the posting's own JSON endpoint.
-    if (/myworkdayjobs\.com$|myworkdaysite\.com$/.test(host)) {
+    if (/myworkdayjobs\.com$/.test(host)) {
       const ji = parts.indexOf("job");
-      if (ji > 0 && /myworkdayjobs\.com$/.test(host)) {
+      if (ji > 0) {
         const tenant = host.split(".")[0];
         const site = parts[ji - 1];
         const api = `https://${host}/wday/cxs/${tenant}/${site}/job/${parts.slice(ji + 1).join("/")}`;
-        const r = await get(api, { json: true });
+        const r = await getRetry(api, { json: true }, 5);
         if (r.status === 404 || r.status === 410) return ["closed", "workday 404"];
         if (r.ok) { const d = await r.json().catch(() => null); return d && d.jobPostingInfo ? ["open", "workday"] : ["unknown", "workday no info"]; }
         return ["unknown", "workday " + r.status];
@@ -62,7 +109,7 @@ async function check(url) {
     if (/greenhouse\.io$/.test(host)) {
       const ji = parts.indexOf("jobs");
       if (ji > 0) {
-        const r = await get(`https://boards-api.greenhouse.io/v1/boards/${parts[ji - 1]}/jobs/${parts[ji + 1]}`, { json: true });
+        const r = await getRetry(`https://boards-api.greenhouse.io/v1/boards/${parts[ji - 1]}/jobs/${parts[ji + 1]}`, { json: true });
         if (r.status === 404) return ["closed", "greenhouse 404"];
         if (r.ok) return ["open", "greenhouse"];
         return ["unknown", "greenhouse " + r.status];
@@ -78,14 +125,14 @@ async function check(url) {
     if (host === "jobs.smartrecruiters.com" && parts.length >= 2) {
       const id = (parts[1].match(/^\d+/) || [])[0];
       if (id) {
-        const r = await get(`https://api.smartrecruiters.com/v1/companies/${parts[0]}/postings/${id}`, { json: true });
+        const r = await getRetry(`https://api.smartrecruiters.com/v1/companies/${parts[0]}/postings/${id}`, { json: true });
         if (r.status === 404) return ["closed", "smartrecruiters 404"];
         if (r.ok) { const d = await r.json().catch(() => ({})); return d.active === false ? ["closed", "smartrecruiters inactive"] : ["open", "smartrecruiters"]; }
         return ["unknown", "smartrecruiters " + r.status];
       }
     }
     // Everything else: load the page and look for clear signs it is gone.
-    const r = await get(url);
+    const r = await getRetry(url, {}, 2);
     if (r.status === 404 || r.status === 410) return ["closed", "page " + r.status];
     if (!r.ok) return ["unknown", "page " + r.status];
     const final = r.url.toLowerCase();
@@ -96,40 +143,102 @@ async function check(url) {
     const html = (await r.text()).slice(0, 600000);
     const visible = html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ").replace(/<noscript[\s\S]*?<\/noscript>/gi, " ").replace(/<!--[\s\S]*?-->/g, " ").replace(/<[^>]+>/g, " ");
     const text = visible.replace(/\s+/g, " ").toLowerCase();
-    // A page with almost no visible text is built by JavaScript; we cannot judge it, so keep it.
+    // A page with almost no visible text is built by JavaScript; pass 2 opens it in a browser.
     if (text.length < 400) return ["unknown", "page needs javascript"];
-    const hit = CLOSED_TEXT.find(p => text.includes(p));
-    if (hit && /apply now|apply for this job|submit (your )?application|start application/.test(text)) return ["open", "page has apply button"];
-    if (hit) return ["closed", "page says: " + hit];
-    return ["open", "page ok"];
+    return judgeText(text, title);
   } catch (e) {
     return ["unknown", e.name === "AbortError" ? "timeout" : "error"];
   }
 }
 
+// Pass 2: open the page in headless Chromium and judge what renders.
+async function renderPass(targets, titleOf, result) {
+  let chromium;
+  try { ({ chromium } = await import("playwright")); } catch { console.log("Playwright not installed; skipping browser pass."); return 0; }
+  let browser;
+  try { browser = await chromium.launch(); } catch (e) { console.log("Browser would not start:", e.message); return 0; }
+  const ctx = await browser.newContext({ userAgent: BROWSER_UA });
+  const started = Date.now();
+  let i = 0, done = 0;
+  async function worker() {
+    while (i < targets.length && Date.now() - started < RENDER_BUDGET_MS) {
+      const url = targets[i++];
+      const page = await ctx.newPage();
+      try {
+        const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
+        if (resp && (resp.status() === 404 || resp.status() === 410)) { result.set(url, ["closed", "browser " + resp.status()]); continue; }
+        await page.waitForLoadState("networkidle", { timeout: 12000 }).catch(() => {});
+        await sleep(1500);
+        const final = page.url().toLowerCase();
+        if (/[?&]error=true|jobnotfound|job-not-found|notfound|expired|jobclosed/.test(final) && final !== url.toLowerCase()) { result.set(url, ["closed", "browser: redirected to not-found"]); continue; }
+        const text = ((await page.evaluate(() => document.body ? document.body.innerText : "").catch(() => "")) || "").replace(/\s+/g, " ").toLowerCase();
+        if (text.length < 40) { result.set(url, ["unknown", "browser: empty page"]); continue; }
+        const [state, why] = judgeText(text, titleOf.get(url));
+        result.set(url, [state, "browser: " + why]);
+      } catch (e) {
+        result.set(url, ["unknown", "browser: " + (/timeout/i.test(e.message) ? "timeout" : "error")]);
+      } finally {
+        done++;
+        await page.close().catch(() => {});
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: RENDER_CONCURRENCY }, worker));
+  await browser.close().catch(() => {});
+  return done;
+}
+
+async function runPool(list, n, fn) {
+  let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) { const x = list[i++]; await fn(x); } }));
+}
+
 const data = JSON.parse(await readFile(JOBS, "utf8"));
 const jobs = data.jobs || [];
+const titleOf = new Map(jobs.map(j => [j.url, j.title]));
+const postedOf = new Map(jobs.map(j => [j.url, j.posted]));
 const urls = [...new Set(jobs.map(j => j.url).filter(Boolean))];
 const result = new Map();
-let i = 0;
-async function worker() {
-  while (i < urls.length) { const url = urls[i++]; result.set(url, await check(url)); }
-}
-await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
+// Pass 1. Workday gets its own slow lane so it doesn't rate-limit us.
+const wd = urls.filter(isWorkday), rest = urls.filter(u => !isWorkday(u));
+await Promise.all([
+  runPool(wd, WORKDAY_CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); await sleep(250); }),
+  runPool(rest, CONCURRENCY, async u => { result.set(u, await check(u, titleOf.get(u))); }),
+]);
+
+// Pass 2 for anything we couldn't judge from raw HTML (oldest first, since those matter most).
+const toRender = urls
+  .filter(u => result.get(u)[0] === "unknown" && !/^workday/.test(result.get(u)[1]))
+  .sort((a, b) => (Date.parse(postedOf.get(a) || 0) || 0) - (Date.parse(postedOf.get(b) || 0) || 0));
+const rendered = await renderPass(toRender, titleOf, result);
+
+const ageDays = u => { const p = Date.parse(postedOf.get(u) || ""); return isNaN(p) ? 0 : (Date.now() - p) / 864e5; };
 const closed = urls.filter(u => result.get(u)[0] === "closed");
+const openN = urls.filter(u => result.get(u)[0] === "open").length;
+const stale = urls.filter(u => result.get(u)[0] === "unknown" && ageDays(u) > STALE_DAYS);
+
 const tally = {};
 for (const [, [state, why]] of result) { const k = state + ": " + why.replace(/page says: .*/, "page says closed"); tally[k] = (tally[k] || 0) + 1; }
-const share = closed.length / Math.max(1, urls.length);
-const report = { checkedAt: new Date().toISOString(), checked: urls.length, closed: closed.length, applied: false, tally, removed: [] };
+const report = {
+  checkedAt: new Date().toISOString(), checked: urls.length, confirmedOpen: openN, closed: closed.length,
+  unconfirmedStale: stale.length, unconfirmedKept: urls.length - openN - closed.length - stale.length,
+  staleDays: STALE_DAYS, rendered, applied: false, tally, removed: [],
+};
 
-// Safety: if a large share looks closed, something is blocking the check. Change nothing.
-if (share > 0.4) {
+// Safety: if a large share looks closed, or almost nothing could be confirmed open,
+// something is blocking the check. Change nothing.
+const closedShare = closed.length / Math.max(1, urls.length);
+const openShare = openN / Math.max(1, urls.length);
+if (closedShare > 0.4) {
   report.note = "Too many postings looked closed; nothing was removed.";
 } else {
   const gone = new Set(closed);
+  if (openShare >= 0.3) for (const u of stale) gone.add(u);
+  else report.note = "Too few postings could be confirmed open, so unconfirmed older postings were kept this time.";
+  const why = u => result.get(u)[0] === "closed" ? result.get(u)[1] : `not confirmed open, posted ${Math.round(ageDays(u))} days ago (${result.get(u)[1]})`;
   const keep = jobs.filter(j => !gone.has(j.url));
-  report.removed = jobs.filter(j => gone.has(j.url)).map(j => ({ title: j.title, company: j.company, url: j.url, why: result.get(j.url)[1] }));
+  report.removed = jobs.filter(j => gone.has(j.url)).map(j => ({ title: j.title, company: j.company, url: j.url, why: why(j.url) }));
   data.jobs = keep;
   data.count = keep.length;
   data.removedClosed = report.removed.length;
@@ -146,5 +255,5 @@ if (share > 0.4) {
   report.applied = true;
 }
 await writeFile("public/live-check.json", JSON.stringify(report, null, 1));
-console.log(`Checked ${urls.length}, closed ${closed.length}${report.applied ? " (removed)" : " (not applied)"}`);
+console.log(`Checked ${urls.length}: open ${openN}, closed ${closed.length}, unconfirmed & older than ${STALE_DAYS}d ${stale.length}, browser-checked ${rendered}. ${report.applied ? "Removed " + report.removed.length : "Nothing removed"}.`);
 console.log(tally);

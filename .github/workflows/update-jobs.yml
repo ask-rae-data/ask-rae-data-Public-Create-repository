@@ -65,9 +65,16 @@ jobs:
           else MODE=full; fi
           echo "Paid mode: $MODE"
           MODE="$MODE" node scripts/fetch-paid.mjs
-      - name: Remove closed or expired postings
+      - name: Install a headless browser for the link check
         if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
+        run: |
+          npm install --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Remove closed, expired, or unconfirmed older postings
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        timeout-minutes: 40
         run: node scripts/check-live.mjs
       - name: Choose Ask RAE picks (featured roles and the LinkedIn post)
         if: steps.guard.outputs.skip != 'true'
