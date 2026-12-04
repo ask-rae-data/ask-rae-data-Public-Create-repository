@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T10:45:48.198Z",
+ "generatedAt": "2026-12-04T19:41:18.645Z",
  "featured": [
   {
    "title": "Executive Assistant - C-suite",
@@ -72,6 +72,19 @@
    "level": "ea"
   },
   {
+   "title": "Executive Assistant (Hybrid)",
+   "company": "CrowdStrike",
+   "city": "Redmond",
+   "state": "WA",
+   "workplace": "Hybrid",
+   "payMin": 86000,
+   "payMax": 140000,
+   "posted": "2026-11-30T00:00:00",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Executive-Assistant--Hybrid-_R31096",
+   "source": "Workday",
+   "level": "ea"
+  },
+  {
    "title": "Executive Assistant",
    "company": "IEQ Capital",
    "city": "Los Angeles",
@@ -85,29 +98,16 @@
    "level": "ea"
   },
   {
-   "title": "Executive Assistant & Workplace Experience Lead",
-   "company": "Frontera",
-   "city": "Denver",
-   "state": "CO",
+   "title": "Executive Administrative Assistant",
+   "company": "JPMorgan Chase & Co.",
+   "city": "New York",
+   "state": "NY",
    "workplace": "On-site",
-   "payMin": 90000,
-   "payMax": 115000,
-   "posted": "2026-11-30T16:25:40",
-   "url": "https://job-boards.greenhouse.io/fronterahealth/jobs/5311730007",
-   "source": "Greenhouse",
-   "level": "senior"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Baker McKenzie",
-   "city": "Chicago",
-   "state": "IL",
-   "workplace": "Hybrid",
-   "payMin": 80325,
-   "payMax": 90531,
-   "posted": "2026-11-30T19:51:31.556",
-   "url": "https://careers.bakermckenzie.com/en_US/opportunities/JobDetail/Executive-Assistant/3965",
-   "source": "Avature",
+   "payMin": 76003,
+   "payMax": 130000,
+   "posted": "2026-11-27T21:17:21",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812065",
+   "source": "Oracle",
    "level": "ea"
   }
  ]
