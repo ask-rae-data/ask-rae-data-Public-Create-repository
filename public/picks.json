@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:19:13.201Z",
+ "generatedAt": "2026-12-08T12:04:30.229Z",
  "featured": [
   {
    "title": "Executive Assistant, Finance - Dallas, TX",
@@ -16,32 +16,32 @@
    "payText": "$93K–$139K"
   },
   {
-   "title": "Executive Assistant - C-suite",
-   "company": "Rithum LinkedIn Board",
-   "city": "Dallas",
+   "title": "Executive Assistant to Group President",
+   "company": "Caterpillar Inc.",
+   "city": "Irving",
    "state": "TX",
-   "workplace": "Hybrid",
-   "payMin": 85000,
-   "payMax": 130000,
-   "posted": "2026-11-25T00:51:45",
-   "url": "https://job-boards.greenhouse.io/rithumliboard/jobs/8415819",
-   "source": "Greenhouse",
+   "workplace": "On-site",
+   "payMin": 89210,
+   "payMax": 133810,
+   "posted": "2026-12-04T00:00:00",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
+   "source": "Workday",
    "level": "ea",
-   "payText": "$85K–$130K"
+   "payText": "$89K–$134K"
   },
   {
-   "title": "Executive Assistant - C-suite",
-   "company": "Rithum",
-   "city": "Dallas",
+   "title": "[Mid Level] Korean Bilingual Executive Administrative Assistant 5 - Executive Calendar, Travel & Office Management (18394-1)",
+   "company": "JND",
+   "city": "Plano",
    "state": "TX",
-   "workplace": "Hybrid",
-   "payMin": 85000,
-   "payMax": 130000,
-   "posted": "2026-11-25T00:51:25",
-   "url": "https://job-boards.greenhouse.io/rithum/jobs/8415452",
-   "source": "Greenhouse",
+   "workplace": "On-site",
+   "payMin": 104000,
+   "payMax": 108160,
+   "posted": "2026-12-07T19:57:20.537",
+   "url": "https://jnd-inc.breezy.hr/p/ca3c48869432-mid-level-korean-bilingual-executive-administrative-assistant-5-executive-calendar-travel-office-management-18394-1",
+   "source": "Breezy",
    "level": "ea",
-   "payText": "$85K–$130K"
+   "payText": "$104K–$108K"
   }
  ],
  "post": [
@@ -72,42 +72,42 @@
    "level": "ea"
   },
   {
-   "title": "Executive Assistant, Finance - Dallas, TX",
-   "company": "VetJobs",
-   "city": "Dallas",
-   "state": "TX",
-   "workplace": "On-site",
-   "payMin": 93000,
-   "payMax": 139000,
-   "posted": "2026-12-07T00:00:00",
-   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=16030&siteid=6098&PageType=JobDetails&jobid=3402261",
-   "source": "Brassring",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant, NA Stores",
+   "title": "Executive Assistant , Security Services &Observability",
    "company": "Amazon",
    "city": "Seattle",
    "state": "WA",
    "workplace": "On-site",
-   "payMin": 82700,
-   "payMax": 129800,
-   "posted": "2026-12-08T00:00:00",
-   "url": "https://www.amazon.jobs/en/jobs/10619092",
+   "payMin": 81600,
+   "payMax": 142800,
+   "posted": "2026-12-05T00:00:00",
+   "url": "https://www.amazon.jobs/en/jobs/10618490",
    "source": "In-house",
    "level": "ea"
   },
   {
    "title": "Executive Assistant",
-   "company": "Hermeus",
-   "city": "Washington",
-   "state": "DC",
+   "company": "Suffolk",
+   "city": "New York",
+   "state": "NY",
    "workplace": "Hybrid",
-   "payMin": 95000,
-   "payMax": 125000,
-   "posted": "2026-12-07T00:00:00",
-   "url": "https://jobs.lever.co/hermeus/548b45a8-b90e-437a-b715-31ce0e32b8f0",
-   "source": "Lever.co",
+   "payMin": 98000,
+   "payMax": 142000,
+   "posted": "2026-12-05T10:31:52.845",
+   "url": "https://careers-suffolkconstruction.icims.com/jobs/12341/executive-assistant/job",
+   "source": "iCIMS",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant and Office Administrator",
+   "company": "Cirrascale Cloud Services",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "On-site",
+   "payMin": 110000,
+   "payMax": 140000,
+   "posted": "2026-12-06T20:09:10.795",
+   "url": "https://ats.rippling.com/cirrascale-careers/jobs/9eeab12c-2b64-4c51-8dfe-0b424227bc76",
+   "source": "Rippling",
    "level": "ea"
   }
  ]
