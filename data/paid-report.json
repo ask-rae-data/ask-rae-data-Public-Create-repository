@@ -1,29 +1,15 @@
 {
  "summary": {
   "mode": "full",
-  "at": "2026-12-08T00:33:48.075Z",
+  "at": "2026-12-08T07:11:18.958Z",
   "endpoint": "https://active-jobs-db.p.rapidapi.com/active-ats",
   "probes": [],
-  "calls": 15,
-  "raw": 0,
-  "keptThisRun": 0,
-  "storeTotal": 1020,
+  "calls": 2,
+  "raw": 110,
+  "keptThisRun": 105,
+  "storeTotal": 1017,
   "errors": [
-   "Executive Assistant @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Chief of Staff @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Executive Business Partner @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Administrative Manager @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Director of Administration @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Administrative Director @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Administration Manager @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Chief Administrative Officer @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Administrative Services Manager @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Executive Administrator @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Administrative Assistant @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Executive Coordinator @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Office Manager @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Administrative Coordinator @0: 403 {\"message\":\"You are not subscribed to this API.\"}",
-   "Receptionist @0: 403 {\"message\":\"You are not subscribed to this API.\"}"
+   "Stopped at 110 jobs to stay inside the plan limit"
   ]
  },
  "sample": null
