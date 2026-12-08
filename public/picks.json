@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T19:27:46.510Z",
+ "generatedAt": "2026-12-08T00:42:18.454Z",
  "featured": [
   {
    "title": "Executive Assistant - C-suite",
@@ -16,32 +16,18 @@
    "payText": "$85K–$130K"
   },
   {
-   "title": "Senior Executive Assistant",
-   "company": "Citi",
-   "city": "Irving",
+   "title": "Executive Assistant - C-suite",
+   "company": "Rithum",
+   "city": "Dallas",
    "state": "TX",
    "workplace": "Hybrid",
-   "payMin": 81010,
-   "payMax": 105690,
-   "posted": "2026-11-23T00:00:00",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Senior-Executive-Assistant_261011546",
-   "source": "Workday",
-   "level": "senior",
-   "payText": "$81K–$106K"
-  },
-  {
-   "title": "Executive Assistant - Volvo Autonomous Solutions",
-   "company": "Volvo Group",
-   "city": "Fort Worth",
-   "state": "TX",
-   "workplace": "On-site",
-   "payMin": 83500,
-   "payMax": 103100,
-   "posted": "2026-11-24T00:00:00",
-   "url": "https://jobs.volvogroup.com/job/Fort-Worth-Executive-Assistant-Volvo-Autonomous-Solutions-TX-76104/1378339155/",
-   "source": "SuccessFactors",
+   "payMin": 85000,
+   "payMax": 130000,
+   "posted": "2026-11-25T00:51:25",
+   "url": "https://job-boards.greenhouse.io/rithum/jobs/8415452",
+   "source": "Greenhouse",
    "level": "ea",
-   "payText": "$84K–$103K"
+   "payText": "$85K–$130K"
   }
  ],
  "post": [
@@ -72,19 +58,6 @@
    "level": "ea"
   },
   {
-   "title": "Executive Assistant (Hybrid)",
-   "company": "CrowdStrike",
-   "city": "Redmond",
-   "state": "WA",
-   "workplace": "Hybrid",
-   "payMin": 86000,
-   "payMax": 140000,
-   "posted": "2026-11-30T00:00:00",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Executive-Assistant--Hybrid-_R31096",
-   "source": "Workday",
-   "level": "ea"
-  },
-  {
    "title": "Executive Assistant",
    "company": "IEQ Capital",
    "city": "Los Angeles",
@@ -99,15 +72,28 @@
   },
   {
    "title": "Executive Assistant",
-   "company": "Horizon Media",
-   "city": "New York",
-   "state": "NY",
+   "company": "Baker McKenzie",
+   "city": "Chicago",
+   "state": "IL",
    "workplace": "Hybrid",
-   "payMin": 80000,
-   "payMax": 120000,
-   "posted": "2026-11-30T00:00:00",
-   "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Executive-Assistant_R0017778",
-   "source": "Workday",
+   "payMin": 80325,
+   "payMax": 90531,
+   "posted": "2026-11-30T19:51:31.556",
+   "url": "https://careers.bakermckenzie.com/en_US/opportunities/JobDetail/Executive-Assistant/3965",
+   "source": "Avature",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Reyes Coca-Cola Bottling",
+   "city": "Sacramento",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 67808,
+   "payMax": 84760,
+   "posted": "2026-11-30T20:58:00",
+   "url": "https://jobportal.reyesholdings.com/ourculture/jobs/41076",
+   "source": "iCIMS",
    "level": "ea"
   }
  ]
