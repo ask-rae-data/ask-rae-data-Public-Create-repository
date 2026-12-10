@@ -1,15 +1,15 @@
 {
  "summary": {
-  "generatedAt": "2026-12-08T11:44:43.942Z",
+  "generatedAt": "2026-12-10T01:31:27.478Z",
   "companiesChecked": 157,
   "companiesWorking": 108,
-  "rawJobs": 22074,
-  "adminJobs": 82,
+  "rawJobs": 22050,
+  "adminJobs": 78,
   "dropped": {
-   "notAdmin": 21896,
-   "notUS": 50,
-   "old": 13,
-   "dup": 33
+   "notAdmin": 21883,
+   "notUS": 52,
+   "old": 12,
+   "dup": 25
   }
  },
  "companies": [
@@ -17,7 +17,7 @@
    "source": "Ashby",
    "company": "Cohere",
    "ok": true,
-   "openJobs": 111
+   "openJobs": 110
   },
   {
    "source": "Ashby",
@@ -29,7 +29,7 @@
    "source": "Ashby",
    "company": "Harvey",
    "ok": true,
-   "openJobs": 356
+   "openJobs": 351
   },
   {
    "source": "Ashby",
@@ -47,25 +47,25 @@
    "source": "Ashby",
    "company": "Multiverse",
    "ok": true,
-   "openJobs": 17
+   "openJobs": 18
   },
   {
    "source": "Ashby",
    "company": "Notion",
    "ok": true,
-   "openJobs": 173
+   "openJobs": 171
   },
   {
    "source": "Ashby",
    "company": "OpenAI",
    "ok": true,
-   "openJobs": 886
+   "openJobs": 877
   },
   {
    "source": "Ashby",
    "company": "Perplexity",
    "ok": true,
-   "openJobs": 145
+   "openJobs": 146
   },
   {
    "source": "Ashby",
@@ -77,7 +77,7 @@
    "source": "Ashby",
    "company": "Replit",
    "ok": true,
-   "openJobs": 37
+   "openJobs": 38
   },
   {
    "source": "Ashby",
@@ -89,19 +89,19 @@
    "source": "Ashby",
    "company": "Sierra",
    "ok": true,
-   "openJobs": 199
+   "openJobs": 198
   },
   {
    "source": "Ashby",
    "company": "Snowflake",
    "ok": true,
-   "openJobs": 399
+   "openJobs": 412
   },
   {
    "source": "Ashby",
    "company": "Supabase",
    "ok": true,
-   "openJobs": 81
+   "openJobs": 80
   },
   {
    "source": "Ashby",
@@ -113,37 +113,37 @@
    "source": "Greenhouse",
    "company": "Affirm",
    "ok": true,
-   "openJobs": 228
+   "openJobs": 225
   },
   {
    "source": "Greenhouse",
    "company": "Airbnb",
    "ok": true,
-   "openJobs": 192
+   "openJobs": 183
   },
   {
    "source": "Greenhouse",
    "company": "Airtable",
    "ok": true,
-   "openJobs": 9
+   "openJobs": 12
   },
   {
    "source": "Greenhouse",
    "company": "Anduril",
    "ok": true,
-   "openJobs": 2605
+   "openJobs": 2635
   },
   {
    "source": "Greenhouse",
    "company": "Anthropic",
    "ok": true,
-   "openJobs": 680
+   "openJobs": 683
   },
   {
    "source": "Greenhouse",
    "company": "Asana",
    "ok": true,
-   "openJobs": 110
+   "openJobs": 109
   },
   {
    "source": "Greenhouse",
@@ -155,19 +155,19 @@
    "source": "Greenhouse",
    "company": "Block",
    "ok": true,
-   "openJobs": 177
+   "openJobs": 182
   },
   {
    "source": "Greenhouse",
    "company": "Brex",
    "ok": true,
-   "openJobs": 263
+   "openJobs": 271
   },
   {
    "source": "Greenhouse",
    "company": "Bridgewater Associates",
    "ok": true,
-   "openJobs": 17
+   "openJobs": 16
   },
   {
    "source": "Greenhouse",
@@ -185,13 +185,13 @@
    "source": "Greenhouse",
    "company": "Carta",
    "ok": true,
-   "openJobs": 76
+   "openJobs": 68
   },
   {
    "source": "Greenhouse",
    "company": "Chime",
    "ok": true,
-   "openJobs": 76
+   "openJobs": 75
   },
   {
    "source": "Greenhouse",
@@ -207,7 +207,7 @@
    "source": "Greenhouse",
    "company": "Cloudflare",
    "ok": true,
-   "openJobs": 540
+   "openJobs": 545
   },
   {
    "source": "Greenhouse",
@@ -219,7 +219,7 @@
    "source": "Greenhouse",
    "company": "Databricks",
    "ok": true,
-   "openJobs": 835
+   "openJobs": 822
   },
   {
    "source": "Greenhouse",
@@ -231,49 +231,49 @@
    "source": "Greenhouse",
    "company": "Discord",
    "ok": true,
-   "openJobs": 31
+   "openJobs": 29
   },
   {
    "source": "Greenhouse",
    "company": "DoorDash",
    "ok": true,
-   "openJobs": 400
+   "openJobs": 401
   },
   {
    "source": "Greenhouse",
    "company": "Dropbox",
    "ok": true,
-   "openJobs": 83
+   "openJobs": 92
   },
   {
    "source": "Greenhouse",
    "company": "Duolingo",
    "ok": true,
-   "openJobs": 62
+   "openJobs": 63
   },
   {
    "source": "Greenhouse",
    "company": "Elastic",
    "ok": true,
-   "openJobs": 366
+   "openJobs": 354
   },
   {
    "source": "Greenhouse",
    "company": "Everlane",
    "ok": true,
-   "openJobs": 31
+   "openJobs": 30
   },
   {
    "source": "Greenhouse",
    "company": "Fanatics",
    "ok": true,
-   "openJobs": 40
+   "openJobs": 39
   },
   {
    "source": "Greenhouse",
    "company": "Figma",
    "ok": true,
-   "openJobs": 137
+   "openJobs": 147
   },
   {
    "source": "Greenhouse",
@@ -285,13 +285,13 @@
    "source": "Greenhouse",
    "company": "Flexport",
    "ok": true,
-   "openJobs": 214
+   "openJobs": 219
   },
   {
    "source": "Greenhouse",
    "company": "Gemini",
    "ok": true,
-   "openJobs": 7
+   "openJobs": 6
   },
   {
    "source": "Greenhouse",
@@ -313,61 +313,61 @@
    "source": "Greenhouse",
    "company": "GitLab",
    "ok": true,
-   "openJobs": 229
+   "openJobs": 233
   },
   {
    "source": "Greenhouse",
    "company": "Glossier",
    "ok": true,
-   "openJobs": 10
+   "openJobs": 9
   },
   {
    "source": "Greenhouse",
    "company": "Gusto",
    "ok": true,
-   "openJobs": 83
+   "openJobs": 80
   },
   {
    "source": "Greenhouse",
    "company": "Harry's",
    "ok": true,
-   "openJobs": 14
+   "openJobs": 15
   },
   {
    "source": "Greenhouse",
    "company": "HubSpot",
    "ok": true,
-   "openJobs": 63
+   "openJobs": 51
   },
   {
    "source": "Greenhouse",
    "company": "Instacart",
    "ok": true,
-   "openJobs": 104
+   "openJobs": 109
   },
   {
    "source": "Greenhouse",
    "company": "Jane Street",
    "ok": true,
-   "openJobs": 223
+   "openJobs": 222
   },
   {
    "source": "Greenhouse",
    "company": "Justworks",
    "ok": true,
-   "openJobs": 94
+   "openJobs": 92
   },
   {
    "source": "Greenhouse",
    "company": "Lyft",
    "ok": true,
-   "openJobs": 144
+   "openJobs": 141
   },
   {
    "source": "Greenhouse",
    "company": "Mercury",
    "ok": true,
-   "openJobs": 65
+   "openJobs": 64
   },
   {
    "source": "Greenhouse",
@@ -383,25 +383,25 @@
    "source": "Greenhouse",
    "company": "MongoDB",
    "ok": true,
-   "openJobs": 432
+   "openJobs": 441
   },
   {
    "source": "Greenhouse",
    "company": "Okta",
    "ok": true,
-   "openJobs": 349
+   "openJobs": 347
   },
   {
    "source": "Greenhouse",
    "company": "One Medical",
    "ok": true,
-   "openJobs": 320
+   "openJobs": 317
   },
   {
    "source": "Greenhouse",
    "company": "Oscar Health",
    "ok": true,
-   "openJobs": 170
+   "openJobs": 164
   },
   {
    "source": "Greenhouse",
@@ -413,19 +413,19 @@
    "source": "Greenhouse",
    "company": "Peloton",
    "ok": true,
-   "openJobs": 45
+   "openJobs": 47
   },
   {
    "source": "Greenhouse",
    "company": "Pinterest",
    "ok": true,
-   "openJobs": 142
+   "openJobs": 132
   },
   {
    "source": "Greenhouse",
    "company": "Point72",
    "ok": true,
-   "openJobs": 203
+   "openJobs": 200
   },
   {
    "source": "Greenhouse",
@@ -437,67 +437,67 @@
    "source": "Greenhouse",
    "company": "Reddit",
    "ok": true,
-   "openJobs": 175
+   "openJobs": 173
   },
   {
    "source": "Greenhouse",
    "company": "Rent the Runway",
    "ok": true,
-   "openJobs": 24
+   "openJobs": 22
   },
   {
    "source": "Greenhouse",
    "company": "Robinhood",
    "ok": true,
-   "openJobs": 178
+   "openJobs": 184
   },
   {
    "source": "Greenhouse",
    "company": "Roblox",
    "ok": true,
-   "openJobs": 258
+   "openJobs": 259
   },
   {
    "source": "Greenhouse",
    "company": "Samsara",
    "ok": true,
-   "openJobs": 305
+   "openJobs": 313
   },
   {
    "source": "Greenhouse",
    "company": "Scale AI",
    "ok": true,
-   "openJobs": 159
+   "openJobs": 161
   },
   {
    "source": "Greenhouse",
    "company": "SeatGeek",
    "ok": true,
-   "openJobs": 36
+   "openJobs": 38
   },
   {
    "source": "Greenhouse",
    "company": "SoFi",
    "ok": true,
-   "openJobs": 58
+   "openJobs": 60
   },
   {
    "source": "Greenhouse",
    "company": "SpaceX",
    "ok": true,
-   "openJobs": 3377
+   "openJobs": 3420
   },
   {
    "source": "Greenhouse",
    "company": "Squarespace",
    "ok": true,
-   "openJobs": 21
+   "openJobs": 22
   },
   {
    "source": "Greenhouse",
    "company": "Stripe",
    "ok": true,
-   "openJobs": 738
+   "openJobs": 739
   },
   {
    "source": "Greenhouse",
@@ -509,7 +509,7 @@
    "source": "Greenhouse",
    "company": "The Trade Desk",
    "ok": true,
-   "openJobs": 144
+   "openJobs": 148
   },
   {
    "source": "Greenhouse",
@@ -521,13 +521,13 @@
    "source": "Greenhouse",
    "company": "Twilio",
    "ok": true,
-   "openJobs": 102
+   "openJobs": 110
   },
   {
    "source": "Greenhouse",
    "company": "Twitch",
    "ok": true,
-   "openJobs": 53
+   "openJobs": 50
   },
   {
    "source": "Greenhouse",
@@ -545,25 +545,25 @@
    "source": "Greenhouse",
    "company": "ZipRecruiter",
    "ok": true,
-   "openJobs": 47
+   "openJobs": 46
   },
   {
    "source": "Greenhouse",
    "company": "Zocdoc",
    "ok": true,
-   "openJobs": 65
+   "openJobs": 62
   },
   {
    "source": "Greenhouse",
    "company": "Zscaler",
    "ok": true,
-   "openJobs": 362
+   "openJobs": 358
   },
   {
    "source": "Lever",
    "company": "Anchorage Digital",
    "ok": true,
-   "openJobs": 14
+   "openJobs": 13
   },
   {
    "source": "Lever",
@@ -585,7 +585,7 @@
    "source": "Lever",
    "company": "Match Group",
    "ok": true,
-   "openJobs": 73
+   "openJobs": 74
   },
   {
    "source": "Lever",
@@ -597,13 +597,13 @@
    "source": "Lever",
    "company": "Outreach",
    "ok": true,
-   "openJobs": 15
+   "openJobs": 16
   },
   {
    "source": "Lever",
    "company": "Palantir",
    "ok": true,
-   "openJobs": 303
+   "openJobs": 309
   },
   {
    "source": "Lever",
@@ -615,7 +615,7 @@
    "source": "Lever",
    "company": "Spotify",
    "ok": true,
-   "openJobs": 103
+   "openJobs": 0
   },
   {
    "source": "Lever",
@@ -639,13 +639,13 @@
    "source": "Lever",
    "company": "Zoox",
    "ok": true,
-   "openJobs": 247
+   "openJobs": 248
   },
   {
    "source": "SmartRecruiters",
    "company": "Bosch",
    "ok": true,
-   "openJobs": 280
+   "openJobs": 275
   },
   {
    "source": "SmartRecruiters",
@@ -657,25 +657,25 @@
    "source": "SmartRecruiters",
    "company": "Experian",
    "ok": true,
-   "openJobs": 153
+   "openJobs": 155
   },
   {
    "source": "SmartRecruiters",
    "company": "ServiceNow",
    "ok": true,
-   "openJobs": 0
+   "openJobs": 2
   },
   {
    "source": "SmartRecruiters",
    "company": "Sodexo",
    "ok": true,
-   "openJobs": 112
+   "openJobs": 114
   },
   {
    "source": "SmartRecruiters",
    "company": "Ubisoft",
    "ok": true,
-   "openJobs": 106
+   "openJobs": 115
   },
   {
    "source": "SmartRecruiters",
@@ -687,7 +687,7 @@
    "source": "SmartRecruiters",
    "company": "Wise",
    "ok": true,
-   "openJobs": 170
+   "openJobs": 177
   },
   {
    "source": "Workday",
@@ -813,7 +813,7 @@
    "source": "Workday",
    "company": "Capital One",
    "ok": true,
-   "openJobs": 148
+   "openJobs": 141
   },
   {
    "source": "Workday",

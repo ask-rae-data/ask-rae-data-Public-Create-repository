@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T12:04:30.229Z",
+ "generatedAt": "2026-12-10T01:50:13.709Z",
  "featured": [
   {
    "title": "Executive Assistant, Finance - Dallas, TX",
@@ -46,6 +46,32 @@
  ],
  "post": [
   {
+   "title": "Executive Assistant, Executive Team",
+   "company": "Whop",
+   "city": "Palo Alto",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 160000,
+   "payMax": 180000,
+   "posted": "2026-12-09T00:00:00",
+   "url": "https://jobs.ashbyhq.com/whop/659469ef-0229-4e46-8407-33c9e5104cd7",
+   "source": "Ashby",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Antares",
+   "city": "Los Angeles",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 105000,
+   "payMax": 178000,
+   "posted": "2026-12-09T00:00:00",
+   "url": "https://jobs.ashbyhq.com/Antares/73abd2e0-2b8a-4f09-8fc3-d0299f70d6c5",
+   "source": "Ashby",
+   "level": "ea"
+  },
+  {
    "title": "Senior Executive Assistant (Netsec GTM)",
    "company": "Palo Alto Networks",
    "city": "Santa Clara",
@@ -72,42 +98,16 @@
    "level": "ea"
   },
   {
-   "title": "Executive Assistant , Security Services &Observability",
-   "company": "Amazon",
-   "city": "Seattle",
-   "state": "WA",
-   "workplace": "On-site",
-   "payMin": 81600,
-   "payMax": 142800,
-   "posted": "2026-12-05T00:00:00",
-   "url": "https://www.amazon.jobs/en/jobs/10618490",
-   "source": "In-house",
-   "level": "ea"
-  },
-  {
    "title": "Executive Assistant",
-   "company": "Suffolk",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "Hybrid",
-   "payMin": 98000,
-   "payMax": 142000,
-   "posted": "2026-12-05T10:31:52.845",
-   "url": "https://careers-suffolkconstruction.icims.com/jobs/12341/executive-assistant/job",
-   "source": "iCIMS",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant and Office Administrator",
-   "company": "Cirrascale Cloud Services",
+   "company": "Lovable",
    "city": "New York",
    "state": "NY",
    "workplace": "On-site",
-   "payMin": 110000,
-   "payMax": 140000,
-   "posted": "2026-12-06T20:09:10.795",
-   "url": "https://ats.rippling.com/cirrascale-careers/jobs/9eeab12c-2b64-4c51-8dfe-0b424227bc76",
-   "source": "Rippling",
+   "payMin": 126500,
+   "payMax": 170000,
+   "posted": "2026-12-07T00:00:00",
+   "url": "https://jobs.ashbyhq.com/lovable/5b1bb207-b54d-426f-a263-6f7173717516",
+   "source": "Ashby",
    "level": "ea"
   }
  ]
