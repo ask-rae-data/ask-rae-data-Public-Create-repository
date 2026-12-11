@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-10T06:33:54.226Z",
+ "generatedAt": "2026-12-11T08:28:31.787Z",
  "featured": [
+  {
+   "title": "Executive Assistant",
+   "company": "SentiLink",
+   "city": "Austin",
+   "state": "TX",
+   "workplace": "Hybrid",
+   "payMin": 90000,
+   "payMax": 140000,
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://jobs.ashbyhq.com/sentilink/b4110cf5-53c4-4468-b18f-4c0b70b65d34",
+   "source": "Ashby",
+   "level": "ea",
+   "payText": "$90K–$140K"
+  },
   {
    "title": "Executive Assistant, Finance - Dallas, TX",
    "company": "VetJobs",
@@ -28,23 +42,35 @@
    "source": "Workday",
    "level": "ea",
    "payText": "$89K–$134K"
-  },
-  {
-   "title": "[Mid Level] Korean Bilingual Executive Administrative Assistant 5 - Executive Calendar, Travel & Office Management (18394-1)",
-   "company": "JND",
-   "city": "Plano",
-   "state": "TX",
-   "workplace": "On-site",
-   "payMin": 104000,
-   "payMax": 108160,
-   "posted": "2026-12-07T19:57:20.537",
-   "url": "https://jnd-inc.breezy.hr/p/ca3c48869432-mid-level-korean-bilingual-executive-administrative-assistant-5-executive-calendar-travel-office-management-18394-1",
-   "source": "Breezy",
-   "level": "ea",
-   "payText": "$104K–$108K"
   }
  ],
  "post": [
+  {
+   "title": "Executive Business Partner",
+   "company": "Handshake",
+   "city": "San Francisco",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 148000,
+   "payMax": 185000,
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://jobs.ashbyhq.com/handshake/0815b656-598c-4e76-83e9-88cfc0405030",
+   "source": "Ashby",
+   "level": "senior"
+  },
+  {
+   "title": "Executive Assistant 3",
+   "company": "Adobe",
+   "city": "San Jose",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 90100,
+   "payMax": 181000,
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Executive-Assistant-3_R174002-1",
+   "source": "Workday",
+   "level": "ea"
+  },
   {
    "title": "Executive Assistant, Executive Team",
    "company": "Whop",
@@ -72,42 +98,16 @@
    "level": "ea"
   },
   {
-   "title": "Senior Executive Assistant (Netsec GTM)",
-   "company": "Palo Alto Networks",
-   "city": "Santa Clara",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 109500,
-   "payMax": 177100,
-   "posted": "2026-12-07T00:00:00",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Senior-Executive-Assistant--Netsec-GTM-_JR-025509",
-   "source": "Workday",
-   "level": "senior"
-  },
-  {
-   "title": "Executive Assistant to C-Suite",
-   "company": "Transamerica",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "On-site",
+   "title": "Executive Assistant to the CEO ",
+   "company": "Interactive Brokers Group",
+   "city": "Greenwich",
+   "state": "CT",
+   "workplace": "Hybrid",
    "payMin": 150000,
-   "payMax": 170000,
-   "posted": "2026-12-07T00:00:00",
-   "url": "https://transamerica.wd5.myworkdayjobs.com/US/job/New-York-New-York/Executive-Assistant-to-C-Suite_MG1057",
-   "source": "Workday",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Lovable",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "On-site",
-   "payMin": 126500,
-   "payMax": 170000,
-   "posted": "2026-12-07T00:00:00",
-   "url": "https://jobs.ashbyhq.com/lovable/5b1bb207-b54d-426f-a263-6f7173717516",
-   "source": "Ashby",
+   "payMax": 175000,
+   "posted": "2026-12-10T11:00:00",
+   "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/3066",
+   "source": "Dayforce",
    "level": "ea"
   }
  ]
