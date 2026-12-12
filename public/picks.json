@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:28:31.787Z",
+ "generatedAt": "2026-12-12T08:35:52.565Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -45,6 +45,19 @@
   }
  ],
  "post": [
+  {
+   "title": "Executive Assistant, Enterprise Security",
+   "company": "Netflix",
+   "city": "Los Angeles",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 140000,
+   "payMax": 245000,
+   "posted": "2026-12-11T00:00:00",
+   "url": "https://explore.jobs.netflix.net/careers/job/790320034283-executive-assistant-enterprise-security-los-gatos-california-united-states-of-america",
+   "source": "Eightfold",
+   "level": "ea"
+  },
   {
    "title": "Executive Business Partner",
    "company": "Handshake",
@@ -95,19 +108,6 @@
    "posted": "2026-12-09T00:00:00",
    "url": "https://jobs.ashbyhq.com/Antares/73abd2e0-2b8a-4f09-8fc3-d0299f70d6c5",
    "source": "Ashby",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant to the CEO ",
-   "company": "Interactive Brokers Group",
-   "city": "Greenwich",
-   "state": "CT",
-   "workplace": "Hybrid",
-   "payMin": 150000,
-   "payMax": 175000,
-   "posted": "2026-12-10T11:00:00",
-   "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/3066",
-   "source": "Dayforce",
    "level": "ea"
   }
  ]
