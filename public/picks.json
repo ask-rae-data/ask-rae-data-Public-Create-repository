@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T08:35:52.565Z",
+ "generatedAt": "2026-12-13T06:51:49.364Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -85,29 +85,29 @@
    "level": "ea"
   },
   {
-   "title": "Executive Assistant, Executive Team",
-   "company": "Whop",
-   "city": "Palo Alto",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 160000,
-   "payMax": 180000,
-   "posted": "2026-12-09T00:00:00",
-   "url": "https://jobs.ashbyhq.com/whop/659469ef-0229-4e46-8407-33c9e5104cd7",
-   "source": "Ashby",
+   "title": "Executive Assistant to the CEO ",
+   "company": "Interactive Brokers Group",
+   "city": "Greenwich",
+   "state": "CT",
+   "workplace": "Hybrid",
+   "payMin": 150000,
+   "payMax": 175000,
+   "posted": "2026-12-10T11:00:00",
+   "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/3066",
+   "source": "Dayforce",
    "level": "ea"
   },
   {
-   "title": "Executive Assistant",
-   "company": "Antares",
-   "city": "Los Angeles",
-   "state": "CA",
+   "title": "Executive Assistant to C-Suite",
+   "company": "Transamerica",
+   "city": "New York",
+   "state": "NY",
    "workplace": "On-site",
-   "payMin": 105000,
-   "payMax": 178000,
-   "posted": "2026-12-09T00:00:00",
-   "url": "https://jobs.ashbyhq.com/Antares/73abd2e0-2b8a-4f09-8fc3-d0299f70d6c5",
-   "source": "Ashby",
+   "payMin": 150000,
+   "payMax": 170000,
+   "posted": "2026-12-10T00:00:00",
+   "url": "https://transamerica.wd5.myworkdayjobs.com/US/job/New-York-New-York/Executive-Assistant-to-C-Suite_R20063514",
+   "source": "Workday",
    "level": "ea"
   }
  ]

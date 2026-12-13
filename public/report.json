@@ -1,14 +1,14 @@
 {
  "summary": {
-  "generatedAt": "2026-12-12T08:16:51.765Z",
+  "generatedAt": "2026-12-13T06:30:09.926Z",
   "companiesChecked": 157,
   "companiesWorking": 108,
-  "rawJobs": 22142,
-  "adminJobs": 78,
+  "rawJobs": 22148,
+  "adminJobs": 77,
   "dropped": {
-   "notAdmin": 21980,
+   "notAdmin": 21986,
    "notUS": 44,
-   "old": 14,
+   "old": 15,
    "dup": 26
   }
  },
@@ -17,7 +17,7 @@
    "source": "Ashby",
    "company": "Cohere",
    "ok": true,
-   "openJobs": 114
+   "openJobs": 117
   },
   {
    "source": "Ashby",
@@ -59,7 +59,7 @@
    "source": "Ashby",
    "company": "OpenAI",
    "ok": true,
-   "openJobs": 905
+   "openJobs": 904
   },
   {
    "source": "Ashby",
@@ -207,13 +207,13 @@
    "source": "Greenhouse",
    "company": "Cloudflare",
    "ok": true,
-   "openJobs": 553
+   "openJobs": 551
   },
   {
    "source": "Greenhouse",
    "company": "Coinbase",
    "ok": true,
-   "openJobs": 243
+   "openJobs": 245
   },
   {
    "source": "Greenhouse",
@@ -261,7 +261,7 @@
    "source": "Greenhouse",
    "company": "Everlane",
    "ok": true,
-   "openJobs": 31
+   "openJobs": 32
   },
   {
    "source": "Greenhouse",
@@ -389,7 +389,7 @@
    "source": "Greenhouse",
    "company": "Okta",
    "ok": true,
-   "openJobs": 345
+   "openJobs": 343
   },
   {
    "source": "Greenhouse",
@@ -419,7 +419,7 @@
    "source": "Greenhouse",
    "company": "Pinterest",
    "ok": true,
-   "openJobs": 131
+   "openJobs": 130
   },
   {
    "source": "Greenhouse",
@@ -461,7 +461,7 @@
    "source": "Greenhouse",
    "company": "Samsara",
    "ok": true,
-   "openJobs": 314
+   "openJobs": 315
   },
   {
    "source": "Greenhouse",
@@ -485,7 +485,7 @@
    "source": "Greenhouse",
    "company": "SpaceX",
    "ok": true,
-   "openJobs": 3478
+   "openJobs": 3481
   },
   {
    "source": "Greenhouse",
@@ -497,7 +497,7 @@
    "source": "Greenhouse",
    "company": "Stripe",
    "ok": true,
-   "openJobs": 734
+   "openJobs": 732
   },
   {
    "source": "Greenhouse",
@@ -521,7 +521,7 @@
    "source": "Greenhouse",
    "company": "Twilio",
    "ok": true,
-   "openJobs": 109
+   "openJobs": 111
   },
   {
    "source": "Greenhouse",
@@ -557,7 +557,7 @@
    "source": "Greenhouse",
    "company": "Zscaler",
    "ok": true,
-   "openJobs": 347
+   "openJobs": 348
   },
   {
    "source": "Lever",
@@ -687,7 +687,7 @@
    "source": "SmartRecruiters",
    "company": "Wise",
    "ok": true,
-   "openJobs": 168
+   "openJobs": 170
   },
   {
    "source": "Workday",
@@ -1071,7 +1071,7 @@
    "source": "Workday",
    "company": "PNC",
    "ok": false,
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "error": "HTTP 429",
    "entry": [
     "pnc.wd5.myworkdayjobs.com",
     "pnc",
@@ -1095,7 +1095,7 @@
    "source": "Workday",
    "company": "Salesforce",
    "ok": true,
-   "openJobs": 105
+   "openJobs": 104
   },
   {
    "source": "Workday",
