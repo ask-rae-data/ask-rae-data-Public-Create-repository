@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:51:49.364Z",
+ "generatedAt": "2026-12-14T06:51:57.412Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -59,32 +59,6 @@
    "level": "ea"
   },
   {
-   "title": "Executive Business Partner",
-   "company": "Handshake",
-   "city": "San Francisco",
-   "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 148000,
-   "payMax": 185000,
-   "posted": "2026-12-10T00:00:00",
-   "url": "https://jobs.ashbyhq.com/handshake/0815b656-598c-4e76-83e9-88cfc0405030",
-   "source": "Ashby",
-   "level": "senior"
-  },
-  {
-   "title": "Executive Assistant 3",
-   "company": "Adobe",
-   "city": "San Jose",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 90100,
-   "payMax": 181000,
-   "posted": "2026-12-10T00:00:00",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Executive-Assistant-3_R174002-1",
-   "source": "Workday",
-   "level": "ea"
-  },
-  {
    "title": "Executive Assistant to the CEO ",
    "company": "Interactive Brokers Group",
    "city": "Greenwich",
@@ -98,16 +72,42 @@
    "level": "ea"
   },
   {
-   "title": "Executive Assistant to C-Suite",
-   "company": "Transamerica",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "On-site",
-   "payMin": 150000,
-   "payMax": 170000,
-   "posted": "2026-12-10T00:00:00",
-   "url": "https://transamerica.wd5.myworkdayjobs.com/US/job/New-York-New-York/Executive-Assistant-to-C-Suite_R20063514",
+   "title": "Executive Assistant",
+   "company": "Visa",
+   "city": "San Francisco",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 104900,
+   "payMax": 163000,
+   "posted": "2026-12-11T00:00:00",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---New-York-NY/Executive-Assistant_REF091616W",
    "source": "Workday",
+   "level": "ea"
+  },
+  {
+   "title": "Sr. Executive Business Partner",
+   "company": "Klaviyo",
+   "city": "Boston",
+   "state": "MA",
+   "workplace": "On-site",
+   "payMin": 108000,
+   "payMax": 162000,
+   "posted": "2026-12-11T01:22:47",
+   "url": "https://www.klaviyo.com/careers/jobs/8231353003?gh_jid=8231353003",
+   "source": "Greenhouse",
+   "level": "senior"
+  },
+  {
+   "title": "Executive Assistant, Lab Oversight & Policy",
+   "company": "Transluce",
+   "city": "San Francisco",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 120000,
+   "payMax": 160000,
+   "posted": "2026-12-11T20:49:08",
+   "url": "https://jobs.gem.com/transluce/am9icG9zdDqSdyVQuCw2Kaz6CqUtZTGU",
+   "source": "Gem",
    "level": "ea"
   }
  ]
