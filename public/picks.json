@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T06:51:57.412Z",
+ "generatedAt": "2026-12-15T09:02:47.921Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -46,58 +46,6 @@
  ],
  "post": [
   {
-   "title": "Executive Assistant, Enterprise Security",
-   "company": "Netflix",
-   "city": "Los Angeles",
-   "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 140000,
-   "payMax": 245000,
-   "posted": "2026-12-11T00:00:00",
-   "url": "https://explore.jobs.netflix.net/careers/job/790320034283-executive-assistant-enterprise-security-los-gatos-california-united-states-of-america",
-   "source": "Eightfold",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant to the CEO ",
-   "company": "Interactive Brokers Group",
-   "city": "Greenwich",
-   "state": "CT",
-   "workplace": "Hybrid",
-   "payMin": 150000,
-   "payMax": 175000,
-   "posted": "2026-12-10T11:00:00",
-   "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/3066",
-   "source": "Dayforce",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Visa",
-   "city": "San Francisco",
-   "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 104900,
-   "payMax": 163000,
-   "posted": "2026-12-11T00:00:00",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---New-York-NY/Executive-Assistant_REF091616W",
-   "source": "Workday",
-   "level": "ea"
-  },
-  {
-   "title": "Sr. Executive Business Partner",
-   "company": "Klaviyo",
-   "city": "Boston",
-   "state": "MA",
-   "workplace": "On-site",
-   "payMin": 108000,
-   "payMax": 162000,
-   "posted": "2026-12-11T01:22:47",
-   "url": "https://www.klaviyo.com/careers/jobs/8231353003?gh_jid=8231353003",
-   "source": "Greenhouse",
-   "level": "senior"
-  },
-  {
    "title": "Executive Assistant, Lab Oversight & Policy",
    "company": "Transluce",
    "city": "San Francisco",
@@ -108,6 +56,58 @@
    "posted": "2026-12-11T20:49:08",
    "url": "https://jobs.gem.com/transluce/am9icG9zdDqSdyVQuCw2Kaz6CqUtZTGU",
    "source": "Gem",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant, VP, Supply Chain (Hybrid)",
+   "company": "Cisco",
+   "city": "San Jose",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 117100,
+   "payMax": 148500,
+   "posted": "2026-12-14T00:00:00",
+   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2034299EXTERNALENGLOBAL/Executive-Assistant-VP-Supply-Chain-Hybrid",
+   "source": "Phenom",
+   "level": "ea"
+  },
+  {
+   "title": "Sr. Executive Assistant",
+   "company": "Unity Technologies",
+   "city": "Mountain View",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 107800,
+   "payMax": 148200,
+   "posted": "2026-12-14T00:00:00",
+   "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/Sr-Executive-Assistant_JOBREQ-2616868",
+   "source": "Workday",
+   "level": "senior"
+  },
+  {
+   "title": "Executive Business Partner, Tech",
+   "company": "Tubi",
+   "city": "San Francisco",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 98800,
+   "payMax": 141000,
+   "posted": "2026-12-14T19:53:23",
+   "url": "https://job-boards.greenhouse.io/tubitv/jobs/8486015",
+   "source": "Greenhouse",
+   "level": "senior"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Bank of America",
+   "city": "Denver",
+   "state": "CO",
+   "workplace": "Hybrid",
+   "payMin": 70720,
+   "payMax": 135346,
+   "posted": "2026-12-14T00:00:00",
+   "url": "https://ghr.wd1.myworkdayjobs.com/US-EMPLSV/job/Denver/Executive-Assistant_26045683",
+   "source": "Workday",
    "level": "ea"
   }
  ]
