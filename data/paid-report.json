@@ -1,15 +1,15 @@
 {
  "summary": {
   "mode": "full",
-  "at": "2026-12-15T08:40:43.361Z",
+  "at": "2026-12-16T07:44:47.962Z",
   "endpoint": "https://active-jobs-db.p.rapidapi.com/active-ats",
   "probes": [],
-  "calls": 11,
-  "raw": 113,
-  "keptThisRun": 112,
-  "storeTotal": 2011,
+  "calls": 2,
+  "raw": 110,
+  "keptThisRun": 109,
+  "storeTotal": 2021,
   "errors": [
-   "Stopped at 113 jobs to stay inside the plan limit"
+   "Stopped at 110 jobs to stay inside the plan limit"
   ]
  },
  "sample": null
