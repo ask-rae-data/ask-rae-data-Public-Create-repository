@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T17:07:04.010Z",
+ "generatedAt": "2026-12-19T16:17:29.920Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -30,34 +30,21 @@
    "payText": "$93K–$139K"
   },
   {
-   "title": "Executive Assistant",
-   "company": "Skadden, Arps, Slate, Meagher & Flom LLP and Affiliates",
-   "city": "Houston",
+   "title": "Executive Assistant to Group President",
+   "company": "Caterpillar Inc.",
+   "city": "Irving",
    "state": "TX",
-   "workplace": "Hybrid",
-   "payMin": 85000,
-   "payMax": 110000,
-   "posted": "2026-12-15T00:00:00",
-   "url": "https://skadden.wd5.myworkdayjobs.com/Skadden_Careers/job/Houston/Executive-Assistant_JR_2871",
+   "workplace": "On-site",
+   "payMin": 89210,
+   "payMax": 133810,
+   "posted": "2026-12-17T00:00:00",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
    "source": "Workday",
    "level": "ea",
-   "payText": "$85K–$110K"
+   "payText": "$89K–$134K"
   }
  ],
  "post": [
-  {
-   "title": "Executive Assistant, Finance Procurement Operations",
-   "company": "Netflix",
-   "city": "Los Angeles",
-   "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 140000,
-   "payMax": 245000,
-   "posted": "2026-12-15T00:00:00",
-   "url": "https://explore.jobs.netflix.net/careers/job/790317916694-executive-assistant-finance-procurement-operations-los-angeles-california-united-states-of-america",
-   "source": "Eightfold",
-   "level": "ea"
-  },
   {
    "title": "Executive Assistant",
    "company": "Premier Global Links LLC",
@@ -96,6 +83,19 @@
    "url": "https://jobs.ashbyhq.com/benchling/601c3d92-ca13-4f1d-b3c1-1de866e58e75",
    "source": "Ashby",
    "level": "ea"
+  },
+  {
+   "title": "Senior Executive Assistant",
+   "company": "Spring Health",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "Hybrid",
+   "payMin": 129780,
+   "payMax": 164450,
+   "posted": "2026-12-18T21:53:21.757",
+   "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/638788f6-cf55-45cc-8cd1-dc47c3542e99",
+   "source": "Ashby",
+   "level": "senior"
   },
   {
    "title": "Executive Assistant III",
