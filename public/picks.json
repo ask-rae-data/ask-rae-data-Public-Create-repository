@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:17:29.920Z",
+ "generatedAt": "2026-12-20T16:32:46.207Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -46,45 +46,6 @@
  ],
  "post": [
   {
-   "title": "Executive Assistant",
-   "company": "Premier Global Links LLC",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "On-site",
-   "payMin": 150000,
-   "payMax": 180000,
-   "posted": "2026-12-16T01:13:45.001",
-   "url": "https://careers-page.com/premier-global-links/job/3W7YYY6W",
-   "source": "Manatal",
-   "level": "ea"
-  },
-  {
-   "title": "Senior Executive Assistant",
-   "company": "Clairity, Inc.",
-   "city": "Boston",
-   "state": "MA",
-   "workplace": "On-site",
-   "payMin": 155000,
-   "payMax": 175000,
-   "posted": "2026-12-15T20:58:36.177",
-   "url": "https://jobs.ashbyhq.com/clairity/ef3d2a16-bd41-4c08-8e7c-16ae5d909b5e",
-   "source": "Ashby",
-   "level": "senior"
-  },
-  {
-   "title": "Executive Assistant - Marketing / G&A",
-   "company": "Benchling",
-   "city": "San Francisco",
-   "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 127500,
-   "payMax": 172500,
-   "posted": "2026-12-15T22:13:52.355",
-   "url": "https://jobs.ashbyhq.com/benchling/601c3d92-ca13-4f1d-b3c1-1de866e58e75",
-   "source": "Ashby",
-   "level": "ea"
-  },
-  {
    "title": "Senior Executive Assistant",
    "company": "Spring Health",
    "city": "New York",
@@ -98,16 +59,55 @@
    "level": "senior"
   },
   {
-   "title": "Executive Assistant III",
-   "company": "Amazon",
-   "city": "Seattle",
-   "state": "WA",
+   "title": "Executive Assistant (Onsite)",
+   "company": "Heartflow",
+   "city": "San Francisco",
+   "state": "CA",
    "workplace": "On-site",
-   "payMin": 98700,
-   "payMax": 160000,
-   "posted": "2026-12-16T00:00:00",
-   "url": "https://www.amazon.jobs/en/jobs/10630557",
-   "source": "In-house",
+   "payMin": 100998,
+   "payMax": 155000,
+   "posted": "2026-12-19T00:54:54",
+   "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6261791004",
+   "source": "Greenhouse",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant to Group President",
+   "company": "Caterpillar Inc.",
+   "city": "Irving",
+   "state": "TX",
+   "workplace": "On-site",
+   "payMin": 89210,
+   "payMax": 133810,
+   "posted": "2026-12-17T00:00:00",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
+   "source": "Workday",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Snap Inc.",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "Hybrid",
+   "payMin": 75982,
+   "payMax": 132995,
+   "posted": "2026-12-17T00:00:00",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/sourced/job/New-York-New-York/Executive-Assistant_R0047794",
+   "source": "Workday",
+   "level": "ea"
+  },
+  {
+   "title": "Executive Assistant to CFO",
+   "company": "Klarna",
+   "city": "Boston",
+   "state": "MA",
+   "workplace": "Hybrid",
+   "payMin": 116310,
+   "payMax": 130267,
+   "posted": "2026-12-17T01:23:24.117",
+   "url": "https://jobs.deel.com/klarna/job-details/e4d089e8-af14-4738-93da-c25cebc24638/overview",
+   "source": "Deel",
    "level": "ea"
   }
  ]
