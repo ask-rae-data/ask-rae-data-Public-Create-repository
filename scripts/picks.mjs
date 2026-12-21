@@ -71,7 +71,12 @@ function payText(j) {
 }
 
 const data = JSON.parse(await readFile(FILE, "utf8"));
-const jobs = data.jobs || [];
+const all = data.jobs || [];
+// Only feature or post roles the link check confirmed open today (falls back to the full list if
+// the check didn't run), so a closed job never ends up in the banner or the LinkedIn post.
+const today = new Date().toISOString().slice(0, 10);
+const confirmed = all.filter(j => j.verified === today);
+const jobs = confirmed.length >= 20 ? confirmed : all;
 // Prefer roles from the last 3 days; widen to 7 days only if needed.
 const featured = chooseFeatured(jobs, 3);
 let post = choose(jobs, 5, 4);

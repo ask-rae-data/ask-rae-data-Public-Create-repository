@@ -26,7 +26,7 @@ const WORKDAY_BUDGET_MS = 26 * 60e3; // Workday is slow (rate limits); it keeps 
 const pass1Over = () => Date.now() - T0 > PASS1_BUDGET_MS;
 const workdayOver = () => Date.now() - T0 > WORKDAY_BUDGET_MS;
 const TIMEOUT = 15000;
-const STALE_DAYS = Number(process.env.STALE_DAYS || 14);
+const STALE_DAYS = Number(process.env.STALE_DAYS || 7);   // was 14: closed jobs were staying up for two weeks
 const UA = "Mozilla/5.0 (compatible; AskRAE-LinkCheck/1.1; +https://rhondaaugustus.com/admin-job-board.html)";
 const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
@@ -40,6 +40,9 @@ const CLOSED_TEXT = [
   "this opening is closed", "sorry, this job", "the position you are looking for", "job you requested",
   "is not currently accepting", "job does not exist", "posting has been removed",
 ];
+// Wordings that the fixed list above missed, e.g. "The job posting you are looking for has expired
+// or the position has already been filled" (BrassRing) or "this requisition has been closed".
+const CLOSED_RE = /\b(job|posting|position|opening|requisition|vacancy|role)\b[^.!?]{0,60}\b(has|have|was|is)\s+(already\s+)?(expired|been filled|been closed|closed|been removed|been cancell?ed)\b|no longer (available|accepting|active|posted|open)|not accepting (applications|applicants)|applications? (are|is) (now )?closed|(posting|job|position) (is )?(expired|unavailable)/;
 const APPLY_TEXT = /apply now|apply for this job|apply to this job|submit (your )?application|start application|apply online|\bapply\b/;
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -80,7 +83,7 @@ async function ashbyIds(org) {
 const isWorkday = url => { try { return /myworkdayjobs\.com$|myworkdaysite\.com$/.test(new URL(url).hostname); } catch { return false; } };
 
 function judgeText(text, title) {
-  const hit = CLOSED_TEXT.find(p => text.includes(p));
+  const hit = CLOSED_TEXT.find(p => text.includes(p)) || (text.match(CLOSED_RE) || [])[0];
   const apply = APPLY_TEXT.test(text);
   if (hit && !/apply now|apply for this job|submit (your )?application|start application/.test(text)) return ["closed", "page says: " + hit];
   // The page must actually be about this job: a careers home or search page is not proof.
@@ -178,9 +181,17 @@ async function renderPass(targets, titleOf, result) {
         await sleep(1500);
         const final = page.url().toLowerCase();
         if (/[?&]error=true|jobnotfound|job-not-found|notfound|expired|jobclosed/.test(final) && final !== url.toLowerCase()) { result.set(url, ["closed", "browser: redirected to not-found"]); continue; }
-        const text = ((await page.evaluate(() => document.body ? document.body.innerText : "").catch(() => "")) || "").replace(/\s+/g, " ").toLowerCase();
+        const read = async () => ((await page.evaluate(() => document.body ? document.body.innerText : "").catch(() => "")) || "").replace(/\s+/g, " ").toLowerCase();
+        let text = await read();
+        let [state, why] = judgeText(text, titleOf.get(url));
+        // Some career sites (BrassRing, Oracle, Paycom) show a splash or spinner first and fill in the
+        // job, or the "expired" notice, a few seconds later. Give unclear pages one more look.
+        if (state === "unknown" || text.length < 400) {
+          await sleep(5000);
+          text = await read();
+          [state, why] = judgeText(text, titleOf.get(url));
+        }
         if (text.length < 40) { result.set(url, ["unknown", "browser: empty page"]); continue; }
-        const [state, why] = judgeText(text, titleOf.get(url));
         result.set(url, [state, "browser: " + why]);
       } catch (e) {
         result.set(url, ["unknown", "browser: " + (/timeout/i.test(e.message) ? "timeout" : "error")]);
@@ -251,6 +262,8 @@ if (closedShare > 0.4) {
   else report.note = "Too few postings could be confirmed open, so unconfirmed older postings were kept this time.";
   const why = u => result.get(u)[0] === "closed" ? result.get(u)[1] : `not confirmed open, posted ${Math.round(ageDays(u))} days ago (${result.get(u)[1]})`;
   const keep = jobs.filter(j => !gone.has(j.url));
+  // Picks and the LinkedIn post only use roles confirmed open today.
+  for (const j of keep) { if (result.get(j.url)?.[0] === "open") j.verified = report.checkedAt.slice(0, 10); else delete j.verified; }
   report.removed = jobs.filter(j => gone.has(j.url)).map(j => ({ title: j.title, company: j.company, url: j.url, why: why(j.url) }));
   data.jobs = keep;
   data.count = keep.length;
