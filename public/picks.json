@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T16:32:46.207Z",
+ "generatedAt": "2026-12-21T14:59:23.841Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -13,35 +13,38 @@
    "url": "https://jobs.ashbyhq.com/sentilink/b4110cf5-53c4-4468-b18f-4c0b70b65d34",
    "source": "Ashby",
    "level": "ea",
+   "verified": "2026-12-21",
    "payText": "$90K–$140K"
   },
   {
-   "title": "Executive Assistant, Finance - Dallas, TX",
-   "company": "VetJobs",
+   "title": "[Mid Level] Korean Bilingual Executive Administrative Assistant 5 - Executive Calendar, Travel & Office Management (18394-1)",
+   "company": "JND",
+   "city": "Plano",
+   "state": "TX",
+   "workplace": "On-site",
+   "payMin": 104000,
+   "payMax": 108160,
+   "posted": "2026-12-07T19:57:20.537",
+   "url": "https://jnd-inc.breezy.hr/p/ca3c48869432-mid-level-korean-bilingual-executive-administrative-assistant-5-executive-calendar-travel-office-management-18394-1",
+   "source": "Breezy",
+   "level": "ea",
+   "verified": "2026-12-21",
+   "payText": "$104K–$108K"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Billee.AI",
    "city": "Dallas",
    "state": "TX",
    "workplace": "On-site",
-   "payMin": 93000,
-   "payMax": 139000,
-   "posted": "2026-12-07T00:00:00",
-   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=16030&siteid=6098&PageType=JobDetails&jobid=3402261",
-   "source": "Brassring",
+   "payMin": 80000,
+   "payMax": 100000,
+   "posted": "2026-12-15T00:00:00",
+   "url": "https://billee.applytojob.com/apply/wRySY2OrO6/Executive-Assistant",
+   "source": "JazzHR",
    "level": "ea",
-   "payText": "$93K–$139K"
-  },
-  {
-   "title": "Executive Assistant to Group President",
-   "company": "Caterpillar Inc.",
-   "city": "Irving",
-   "state": "TX",
-   "workplace": "On-site",
-   "payMin": 89210,
-   "payMax": 133810,
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
-   "source": "Workday",
-   "level": "ea",
-   "payText": "$89K–$134K"
+   "verified": "2026-12-21",
+   "payText": "$80K–$100K"
   }
  ],
  "post": [
@@ -56,7 +59,8 @@
    "posted": "2026-12-18T21:53:21.757",
    "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/638788f6-cf55-45cc-8cd1-dc47c3542e99",
    "source": "Ashby",
-   "level": "senior"
+   "level": "senior",
+   "verified": "2026-12-21"
   },
   {
    "title": "Executive Assistant (Onsite)",
@@ -69,46 +73,50 @@
    "posted": "2026-12-19T00:54:54",
    "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6261791004",
    "source": "Greenhouse",
-   "level": "ea"
-  },
-  {
-   "title": "Executive Assistant to Group President",
-   "company": "Caterpillar Inc.",
-   "city": "Irving",
-   "state": "TX",
-   "workplace": "On-site",
-   "payMin": 89210,
-   "payMax": 133810,
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
-   "source": "Workday",
-   "level": "ea"
+   "level": "ea",
+   "verified": "2026-12-21"
   },
   {
    "title": "Executive Assistant",
-   "company": "Snap Inc.",
+   "company": "ChangeIs",
+   "city": "Washington",
+   "state": "DC",
+   "workplace": "Hybrid",
+   "payMin": 105000,
+   "payMax": 105000,
+   "posted": "2026-12-17T16:55:45.159",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08daf3b24018db3e16ec6029d&id=8a7883a8a184746e01a1b1a33af5197a&source=&lang=en",
+   "source": "Paycor",
+   "level": "ea",
+   "verified": "2026-12-21"
+  },
+  {
+   "title": "Executive Assistant, Newsroom - Masthead",
+   "company": "The New York Times",
    "city": "New York",
    "state": "NY",
    "workplace": "Hybrid",
-   "payMin": 75982,
-   "payMax": 132995,
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/sourced/job/New-York-New-York/Executive-Assistant_R0047794",
-   "source": "Workday",
-   "level": "ea"
+   "payMin": 75000,
+   "payMax": 90000,
+   "posted": "2026-12-18T21:49:50",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765873005",
+   "source": "Greenhouse",
+   "level": "senior",
+   "verified": "2026-12-21"
   },
   {
-   "title": "Executive Assistant to CFO",
-   "company": "Klarna",
-   "city": "Boston",
-   "state": "MA",
-   "workplace": "Hybrid",
-   "payMin": 116310,
-   "payMax": 130267,
-   "posted": "2026-12-17T01:23:24.117",
-   "url": "https://jobs.deel.com/klarna/job-details/e4d089e8-af14-4738-93da-c25cebc24638/overview",
-   "source": "Deel",
-   "level": "ea"
+   "title": "Executive Assistant ",
+   "company": "Modena Allergy + Asthma",
+   "city": "San Diego",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 65000,
+   "payMax": 80000,
+   "posted": "2026-12-18T21:38:06",
+   "url": "https://job-boards.greenhouse.io/modenaallergyasthma/jobs/4539610009",
+   "source": "Greenhouse",
+   "level": "ea",
+   "verified": "2026-12-21"
   }
  ]
 }
