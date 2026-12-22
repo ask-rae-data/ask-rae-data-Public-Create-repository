@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:59:23.841Z",
+ "generatedAt": "2026-12-22T18:14:41.308Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -13,23 +13,23 @@
    "url": "https://jobs.ashbyhq.com/sentilink/b4110cf5-53c4-4468-b18f-4c0b70b65d34",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "payText": "$90K–$140K"
   },
   {
-   "title": "[Mid Level] Korean Bilingual Executive Administrative Assistant 5 - Executive Calendar, Travel & Office Management (18394-1)",
-   "company": "JND",
-   "city": "Plano",
+   "title": "Executive Assistant to Group President",
+   "company": "Caterpillar Inc.",
+   "city": "Irving",
    "state": "TX",
    "workplace": "On-site",
-   "payMin": 104000,
-   "payMax": 108160,
-   "posted": "2026-12-07T19:57:20.537",
-   "url": "https://jnd-inc.breezy.hr/p/ca3c48869432-mid-level-korean-bilingual-executive-administrative-assistant-5-executive-calendar-travel-office-management-18394-1",
-   "source": "Breezy",
+   "payMin": 89210,
+   "payMax": 133810,
+   "posted": "2026-12-17T00:00:00",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
+   "source": "Workday",
    "level": "ea",
-   "verified": "2026-12-21",
-   "payText": "$104K–$108K"
+   "verified": "2026-12-22",
+   "payText": "$89K–$134K"
   },
   {
    "title": "Executive Assistant",
@@ -43,11 +43,53 @@
    "url": "https://billee.applytojob.com/apply/wRySY2OrO6/Executive-Assistant",
    "source": "JazzHR",
    "level": "ea",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "payText": "$80K–$100K"
   }
  ],
  "post": [
+  {
+   "title": "Executive Assistant – Perioperative Services",
+   "company": "UCSF",
+   "city": "San Francisco",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 84178,
+   "payMax": 178610,
+   "posted": "2026-12-21T00:00:00",
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12500",
+   "source": "Oracle",
+   "level": "ea",
+   "verified": "2026-12-22"
+  },
+  {
+   "title": "Executive Assistant, REMA",
+   "company": "FINRA",
+   "city": "Washington",
+   "state": "DC",
+   "workplace": "Hybrid",
+   "payMin": 96554,
+   "payMax": 172827,
+   "posted": "2026-12-21T00:00:00",
+   "url": "https://finra.wd1.myworkdayjobs.com/FINRA/job/Washington-DC-Job-Posting/Executive-Assistant--REMA_R-010528",
+   "source": "Workday",
+   "level": "ea",
+   "verified": "2026-12-22"
+  },
+  {
+   "title": "Sr. Executive Assistant, Finance & Investor Relations (IR)",
+   "company": "Guardant Health",
+   "city": "Palo Alto",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 123000,
+   "payMax": 169150,
+   "posted": "2026-12-21T00:00:00",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Sr-Executive-Assistant--Finance---Investor-Relations--IR-_R-101675",
+   "source": "Workday",
+   "level": "senior",
+   "verified": "2026-12-22"
+  },
   {
    "title": "Senior Executive Assistant",
    "company": "Spring Health",
@@ -60,7 +102,7 @@
    "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/638788f6-cf55-45cc-8cd1-dc47c3542e99",
    "source": "Ashby",
    "level": "senior",
-   "verified": "2026-12-21"
+   "verified": "2026-12-22"
   },
   {
    "title": "Executive Assistant (Onsite)",
@@ -74,49 +116,7 @@
    "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6261791004",
    "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-21"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "ChangeIs",
-   "city": "Washington",
-   "state": "DC",
-   "workplace": "Hybrid",
-   "payMin": 105000,
-   "payMax": 105000,
-   "posted": "2026-12-17T16:55:45.159",
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08daf3b24018db3e16ec6029d&id=8a7883a8a184746e01a1b1a33af5197a&source=&lang=en",
-   "source": "Paycor",
-   "level": "ea",
-   "verified": "2026-12-21"
-  },
-  {
-   "title": "Executive Assistant, Newsroom - Masthead",
-   "company": "The New York Times",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "Hybrid",
-   "payMin": 75000,
-   "payMax": 90000,
-   "posted": "2026-12-18T21:49:50",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765873005",
-   "source": "Greenhouse",
-   "level": "senior",
-   "verified": "2026-12-21"
-  },
-  {
-   "title": "Executive Assistant ",
-   "company": "Modena Allergy + Asthma",
-   "city": "San Diego",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 65000,
-   "payMax": 80000,
-   "posted": "2026-12-18T21:38:06",
-   "url": "https://job-boards.greenhouse.io/modenaallergyasthma/jobs/4539610009",
-   "source": "Greenhouse",
-   "level": "ea",
-   "verified": "2026-12-21"
+   "verified": "2026-12-22"
   }
  ]
 }
