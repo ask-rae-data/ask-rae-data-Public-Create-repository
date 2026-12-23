@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:14:41.308Z",
+ "generatedAt": "2026-12-23T18:09:08.111Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -13,7 +13,7 @@
    "url": "https://jobs.ashbyhq.com/sentilink/b4110cf5-53c4-4468-b18f-4c0b70b65d34",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-22",
+   "verified": "2026-12-23",
    "payText": "$90K–$140K"
   },
   {
@@ -28,7 +28,7 @@
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
    "source": "Workday",
    "level": "ea",
-   "verified": "2026-12-22",
+   "verified": "2026-12-23",
    "payText": "$89K–$134K"
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://billee.applytojob.com/apply/wRySY2OrO6/Executive-Assistant",
    "source": "JazzHR",
    "level": "ea",
-   "verified": "2026-12-22",
+   "verified": "2026-12-23",
    "payText": "$80K–$100K"
   }
  ],
@@ -60,63 +60,63 @@
    "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12500",
    "source": "Oracle",
    "level": "ea",
-   "verified": "2026-12-22"
+   "verified": "2026-12-23"
   },
   {
-   "title": "Executive Assistant, REMA",
-   "company": "FINRA",
-   "city": "Washington",
-   "state": "DC",
-   "workplace": "Hybrid",
-   "payMin": 96554,
-   "payMax": 172827,
-   "posted": "2026-12-21T00:00:00",
-   "url": "https://finra.wd1.myworkdayjobs.com/FINRA/job/Washington-DC-Job-Posting/Executive-Assistant--REMA_R-010528",
-   "source": "Workday",
-   "level": "ea",
-   "verified": "2026-12-22"
-  },
-  {
-   "title": "Sr. Executive Assistant, Finance & Investor Relations (IR)",
-   "company": "Guardant Health",
-   "city": "Palo Alto",
+   "title": "Executive Business Partner, Analytics, Insights and Measurement",
+   "company": "Google",
+   "city": "Mountain View",
    "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 123000,
-   "payMax": 169150,
-   "posted": "2026-12-21T00:00:00",
-   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Sr-Executive-Assistant--Finance---Investor-Relations--IR-_R-101675",
-   "source": "Workday",
+   "workplace": "On-site",
+   "payMin": 117000,
+   "payMax": 170000,
+   "posted": "2026-12-23T08:05:32.436",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/128049782697403078",
+   "source": "In-house",
    "level": "senior",
-   "verified": "2026-12-22"
+   "verified": "2026-12-23"
   },
   {
-   "title": "Senior Executive Assistant",
-   "company": "Spring Health",
+   "title": "Executive Assistant",
+   "company": "Absci",
    "city": "New York",
    "state": "NY",
    "workplace": "Hybrid",
-   "payMin": 129780,
-   "payMax": 164450,
-   "posted": "2026-12-18T21:53:21.757",
-   "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/638788f6-cf55-45cc-8cd1-dc47c3542e99",
+   "payMin": 125000,
+   "payMax": 160000,
+   "posted": "2026-12-23T00:29:29.012",
+   "url": "https://jobs.ashbyhq.com/absci/244b104d-212e-49df-a7b3-426040c71484",
    "source": "Ashby",
-   "level": "senior",
-   "verified": "2026-12-22"
+   "level": "ea",
+   "verified": "2026-12-23"
   },
   {
-   "title": "Executive Assistant (Onsite)",
-   "company": "Heartflow",
-   "city": "San Francisco",
+   "title": "Executive Assistant, Office of the CEO",
+   "company": "Gatik AI",
+   "city": "Santa Clara",
    "state": "CA",
    "workplace": "On-site",
-   "payMin": 100998,
-   "payMax": 155000,
-   "posted": "2026-12-19T00:54:54",
-   "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6261791004",
+   "payMin": 125000,
+   "payMax": 150000,
+   "posted": "2026-12-22T21:55:52",
+   "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4738300006?gh_jid=4738300006",
    "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-22"
+   "verified": "2026-12-23"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Sydecar",
+   "city": "San Francisco",
+   "state": "CA",
+   "workplace": "Hybrid",
+   "payMin": 125000,
+   "payMax": 140000,
+   "posted": "2026-12-22T01:30:58.389",
+   "url": "https://jobs.ashbyhq.com/sydecar/fc6e8598-af0c-4c1d-a14e-3bdfe34d68f2",
+   "source": "Ashby",
+   "level": "ea",
+   "verified": "2026-12-23"
   }
  ]
 }
