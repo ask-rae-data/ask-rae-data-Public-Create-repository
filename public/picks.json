@@ -1,36 +1,6 @@
 {
- "generatedAt": "2026-12-23T18:09:08.111Z",
+ "generatedAt": "2026-12-24T17:57:02.973Z",
  "featured": [
-  {
-   "title": "Executive Assistant",
-   "company": "SentiLink",
-   "city": "Austin",
-   "state": "TX",
-   "workplace": "Hybrid",
-   "payMin": 90000,
-   "payMax": 140000,
-   "posted": "2026-12-10T00:00:00",
-   "url": "https://jobs.ashbyhq.com/sentilink/b4110cf5-53c4-4468-b18f-4c0b70b65d34",
-   "source": "Ashby",
-   "level": "ea",
-   "verified": "2026-12-23",
-   "payText": "$90K–$140K"
-  },
-  {
-   "title": "Executive Assistant to Group President",
-   "company": "Caterpillar Inc.",
-   "city": "Irving",
-   "state": "TX",
-   "workplace": "On-site",
-   "payMin": 89210,
-   "payMax": 133810,
-   "posted": "2026-12-17T00:00:00",
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Executive-Assistant-to-Group-President_R0000400566",
-   "source": "Workday",
-   "level": "ea",
-   "verified": "2026-12-23",
-   "payText": "$89K–$134K"
-  },
   {
    "title": "Executive Assistant",
    "company": "Billee.AI",
@@ -43,11 +13,55 @@
    "url": "https://billee.applytojob.com/apply/wRySY2OrO6/Executive-Assistant",
    "source": "JazzHR",
    "level": "ea",
-   "verified": "2026-12-23",
+   "verified": "2026-12-24",
    "payText": "$80K–$100K"
+  },
+  {
+   "title": "Executive Assistant to President",
+   "company": "Federal Reserve System",
+   "city": "Cleveland",
+   "state": "OH",
+   "workplace": "On-site",
+   "payMin": 114100,
+   "payMax": 142600,
+   "posted": "2026-12-21T00:00:00",
+   "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Cleveland-OH/Executive-Assistant-to-President_R-0000034500",
+   "source": "Workday",
+   "level": "ea",
+   "verified": "2026-12-24",
+   "payText": "$114K–$143K"
+  },
+  {
+   "title": "Sr Human Resources and Executive Assistant",
+   "company": "TELA Bio",
+   "city": "Malvern",
+   "state": "PA",
+   "workplace": "On-site",
+   "payMin": 125000,
+   "payMax": 140000,
+   "posted": "2026-12-23T14:45:15.406",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97d77d62-8502-4cc1-8bd6-3519154b4c77&jobId=574648",
+   "source": "ADP",
+   "level": "senior",
+   "verified": "2026-12-24",
+   "payText": "$125K–$140K"
   }
  ],
  "post": [
+  {
+   "title": "Executive Assistant to the Chief Scientist",
+   "company": "Resolution",
+   "city": "Oakland",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 198000,
+   "payMax": 198000,
+   "posted": "2026-12-23T19:54:10.033",
+   "url": "https://jobs.ashbyhq.com/resolution/6312b12a-9dfe-418b-afcb-db3fca3dce21",
+   "source": "Ashby",
+   "level": "ea",
+   "verified": "2026-12-24"
+  },
   {
    "title": "Executive Assistant – Perioperative Services",
    "company": "UCSF",
@@ -60,7 +74,7 @@
    "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12500",
    "source": "Oracle",
    "level": "ea",
-   "verified": "2026-12-23"
+   "verified": "2026-12-24"
   },
   {
    "title": "Executive Business Partner, Analytics, Insights and Measurement",
@@ -74,7 +88,7 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/128049782697403078",
    "source": "In-house",
    "level": "senior",
-   "verified": "2026-12-23"
+   "verified": "2026-12-24"
   },
   {
    "title": "Executive Assistant",
@@ -88,7 +102,7 @@
    "url": "https://jobs.ashbyhq.com/absci/244b104d-212e-49df-a7b3-426040c71484",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-23"
+   "verified": "2026-12-24"
   },
   {
    "title": "Executive Assistant, Office of the CEO",
@@ -102,21 +116,7 @@
    "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4738300006?gh_jid=4738300006",
    "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-23"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Sydecar",
-   "city": "San Francisco",
-   "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 125000,
-   "payMax": 140000,
-   "posted": "2026-12-22T01:30:58.389",
-   "url": "https://jobs.ashbyhq.com/sydecar/fc6e8598-af0c-4c1d-a14e-3bdfe34d68f2",
-   "source": "Ashby",
-   "level": "ea",
-   "verified": "2026-12-23"
+   "verified": "2026-12-24"
   }
  ]
 }
