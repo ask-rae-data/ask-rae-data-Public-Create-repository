@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T17:57:02.973Z",
+ "generatedAt": "2026-12-25T17:58:00.483Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -13,7 +13,7 @@
    "url": "https://billee.applytojob.com/apply/wRySY2OrO6/Executive-Assistant",
    "source": "JazzHR",
    "level": "ea",
-   "verified": "2026-12-24",
+   "verified": "2026-12-25",
    "payText": "$80K–$100K"
   },
   {
@@ -28,7 +28,7 @@
    "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Cleveland-OH/Executive-Assistant-to-President_R-0000034500",
    "source": "Workday",
    "level": "ea",
-   "verified": "2026-12-24",
+   "verified": "2026-12-25",
    "payText": "$114K–$143K"
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97d77d62-8502-4cc1-8bd6-3519154b4c77&jobId=574648",
    "source": "ADP",
    "level": "senior",
-   "verified": "2026-12-24",
+   "verified": "2026-12-25",
    "payText": "$125K–$140K"
   }
  ],
@@ -60,21 +60,7 @@
    "url": "https://jobs.ashbyhq.com/resolution/6312b12a-9dfe-418b-afcb-db3fca3dce21",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-24"
-  },
-  {
-   "title": "Executive Assistant – Perioperative Services",
-   "company": "UCSF",
-   "city": "San Francisco",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 84178,
-   "payMax": 178610,
-   "posted": "2026-12-21T00:00:00",
-   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12500",
-   "source": "Oracle",
-   "level": "ea",
-   "verified": "2026-12-24"
+   "verified": "2026-12-25"
   },
   {
    "title": "Executive Business Partner, Analytics, Insights and Measurement",
@@ -88,7 +74,7 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/128049782697403078",
    "source": "In-house",
    "level": "senior",
-   "verified": "2026-12-24"
+   "verified": "2026-12-25"
   },
   {
    "title": "Executive Assistant",
@@ -102,7 +88,7 @@
    "url": "https://jobs.ashbyhq.com/absci/244b104d-212e-49df-a7b3-426040c71484",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-24"
+   "verified": "2026-12-25"
   },
   {
    "title": "Executive Assistant, Office of the CEO",
@@ -116,7 +102,21 @@
    "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4738300006?gh_jid=4738300006",
    "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-24"
+   "verified": "2026-12-25"
+  },
+  {
+   "title": "Sr. Executive Assistant to CEO",
+   "company": "PragerU",
+   "city": "Los Angeles",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 100000,
+   "payMax": 140000,
+   "posted": "2026-12-23T18:26:23.3",
+   "url": "https://prageru.breezy.hr/p/eee0ac962376-sr-executive-assistant-to-ceo",
+   "source": "Breezy",
+   "level": "senior",
+   "verified": "2026-12-25"
   }
  ]
 }
