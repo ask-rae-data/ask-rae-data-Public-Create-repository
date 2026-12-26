@@ -1,12 +1,12 @@
 {
  "summary": {
-  "generatedAt": "2026-12-25T17:45:37.851Z",
+  "generatedAt": "2026-12-26T16:52:41.818Z",
   "companiesChecked": 157,
-  "companiesWorking": 107,
-  "rawJobs": 21959,
+  "companiesWorking": 108,
+  "rawJobs": 21951,
   "adminJobs": 73,
   "dropped": {
-   "notAdmin": 21811,
+   "notAdmin": 21803,
    "notUS": 34,
    "old": 16,
    "dup": 25
@@ -99,13 +99,13 @@
    "source": "Ashby",
    "company": "Snowflake",
    "ok": true,
-   "openJobs": 399
+   "openJobs": 398
   },
   {
    "source": "Ashby",
    "company": "Supabase",
    "ok": true,
-   "openJobs": 78
+   "openJobs": 77
   },
   {
    "source": "Ashby",
@@ -135,13 +135,13 @@
    "source": "Greenhouse",
    "company": "Anduril",
    "ok": true,
-   "openJobs": 2649
+   "openJobs": 2648
   },
   {
    "source": "Greenhouse",
    "company": "Anthropic",
    "ok": true,
-   "openJobs": 736
+   "openJobs": 737
   },
   {
    "source": "Greenhouse",
@@ -289,7 +289,7 @@
    "source": "Greenhouse",
    "company": "Flexport",
    "ok": true,
-   "openJobs": 231
+   "openJobs": 232
   },
   {
    "source": "Greenhouse",
@@ -393,7 +393,7 @@
    "source": "Greenhouse",
    "company": "Okta",
    "ok": true,
-   "openJobs": 314
+   "openJobs": 313
   },
   {
    "source": "Greenhouse",
@@ -423,7 +423,7 @@
    "source": "Greenhouse",
    "company": "Pinterest",
    "ok": true,
-   "openJobs": 136
+   "openJobs": 135
   },
   {
    "source": "Greenhouse",
@@ -453,19 +453,19 @@
    "source": "Greenhouse",
    "company": "Robinhood",
    "ok": true,
-   "openJobs": 218
+   "openJobs": 217
   },
   {
    "source": "Greenhouse",
    "company": "Roblox",
    "ok": true,
-   "openJobs": 255
+   "openJobs": 254
   },
   {
    "source": "Greenhouse",
    "company": "Samsara",
    "ok": true,
-   "openJobs": 314
+   "openJobs": 313
   },
   {
    "source": "Greenhouse",
@@ -519,7 +519,7 @@
    "source": "Greenhouse",
    "company": "Toast",
    "ok": true,
-   "openJobs": 307
+   "openJobs": 306
   },
   {
    "source": "Greenhouse",
@@ -537,7 +537,7 @@
    "source": "Greenhouse",
    "company": "Waymo",
    "ok": true,
-   "openJobs": 304
+   "openJobs": 303
   },
   {
    "source": "Greenhouse",
@@ -1152,9 +1152,9 @@
   {
    "source": "Workday",
    "company": "The Walt Disney Company",
-   "ok": false,
-   "error": "HTTP 429",
-   "entry": [
+   "ok": true,
+   "openJobs": 0,
+   "fixedEntry": [
     "disney.wd5.myworkdayjobs.com",
     "disney",
     "disneycareer",
