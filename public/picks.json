@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:04:31.489Z",
+ "generatedAt": "2026-12-27T17:37:50.811Z",
  "featured": [
   {
    "title": "Executive Assistant",
@@ -13,7 +13,7 @@
    "url": "https://billee.applytojob.com/apply/wRySY2OrO6/Executive-Assistant",
    "source": "JazzHR",
    "level": "ea",
-   "verified": "2026-12-26",
+   "verified": "2026-12-27",
    "payText": "$80K–$100K"
   },
   {
@@ -28,7 +28,7 @@
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97d77d62-8502-4cc1-8bd6-3519154b4c77&jobId=574648",
    "source": "ADP",
    "level": "senior",
-   "verified": "2026-12-26",
+   "verified": "2026-12-27",
    "payText": "$125K–$140K"
   },
   {
@@ -43,7 +43,7 @@
    "url": "https://job-boards.greenhouse.io/katalyst/jobs/6304934004",
    "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-26",
+   "verified": "2026-12-27",
    "payText": "$95K–$130K"
   }
  ],
@@ -60,49 +60,7 @@
    "url": "https://jobs.ashbyhq.com/resolution/6312b12a-9dfe-418b-afcb-db3fca3dce21",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-26"
-  },
-  {
-   "title": "Executive Business Partner, Analytics, Insights and Measurement",
-   "company": "Google",
-   "city": "Mountain View",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 117000,
-   "payMax": 170000,
-   "posted": "2026-12-23T08:05:32.436",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/128049782697403078",
-   "source": "In-house",
-   "level": "senior",
-   "verified": "2026-12-26"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Absci",
-   "city": "New York",
-   "state": "NY",
-   "workplace": "Hybrid",
-   "payMin": 125000,
-   "payMax": 160000,
-   "posted": "2026-12-23T00:29:29.012",
-   "url": "https://jobs.ashbyhq.com/absci/244b104d-212e-49df-a7b3-426040c71484",
-   "source": "Ashby",
-   "level": "ea",
-   "verified": "2026-12-26"
-  },
-  {
-   "title": "Executive Assistant, Office of the CEO",
-   "company": "Gatik AI",
-   "city": "Santa Clara",
-   "state": "CA",
-   "workplace": "On-site",
-   "payMin": 125000,
-   "payMax": 150000,
-   "posted": "2026-12-22T21:55:52",
-   "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4738300006?gh_jid=4738300006",
-   "source": "Greenhouse",
-   "level": "ea",
-   "verified": "2026-12-26"
+   "verified": "2026-12-27"
   },
   {
    "title": "Sr. Executive Assistant to CEO",
@@ -116,7 +74,49 @@
    "url": "https://prageru.breezy.hr/p/eee0ac962376-sr-executive-assistant-to-ceo",
    "source": "Breezy",
    "level": "senior",
-   "verified": "2026-12-26"
+   "verified": "2026-12-27"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Versana",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "Hybrid",
+   "payMin": 120000,
+   "payMax": 130000,
+   "posted": "2026-12-24T00:00:00",
+   "url": "https://jobs.lever.co/Versana/23f7be25-d38e-42e6-a9b2-5fd040adc667",
+   "source": "Lever.co",
+   "level": "ea",
+   "verified": "2026-12-27"
+  },
+  {
+   "title": "Executive Assistant - Office of the CEO",
+   "company": "Fictiv",
+   "city": "Oakland",
+   "state": "CA",
+   "workplace": "On-site",
+   "payMin": 110000,
+   "payMax": 125000,
+   "posted": "2026-12-25T04:55:23",
+   "url": "https://job-boards.greenhouse.io/fictiv/jobs/8999795002",
+   "source": "Greenhouse",
+   "level": "ea",
+   "verified": "2026-12-27"
+  },
+  {
+   "title": "Executive Assistant to the CEO",
+   "company": "Newark Alliance",
+   "city": "Newark",
+   "state": "NJ",
+   "workplace": "Hybrid",
+   "payMin": 85000,
+   "payMax": 125000,
+   "posted": "2026-12-23T20:00:52.201",
+   "url": "https://jobs.ashbyhq.com/newarkalliance/4567c85e-f2f4-4afd-89d9-bdf70de71395",
+   "source": "Ashby",
+   "level": "ea",
+   "verified": "2026-12-27"
   }
  ]
 }
