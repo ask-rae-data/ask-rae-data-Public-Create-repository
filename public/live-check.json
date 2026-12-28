@@ -1,283 +1,487 @@
 {
- "checkedAt": "2026-12-27T17:37:50.700Z",
- "checked": 1437,
- "confirmedOpen": 1307,
- "closed": 1,
- "unconfirmedStale": 41,
- "unconfirmedKept": 88,
+ "checkedAt": "2026-12-28T21:44:52.828Z",
+ "checked": 1488,
+ "confirmedOpen": 1345,
+ "closed": 20,
+ "unconfirmedStale": 55,
+ "unconfirmedKept": 68,
  "staleDays": 7,
- "rendered": 575,
+ "rendered": 597,
  "applied": true,
  "tally": {
-  "open: ashby": 72,
-  "open: page ok": 401,
+  "open: page ok": 412,
+  "open: browser: page ok": 546,
+  "unknown: browser: empty page": 7,
+  "open: greenhouse": 112,
   "open: smartrecruiters": 41,
-  "open: browser: page ok": 518,
-  "open: workday": 146,
-  "open: greenhouse": 123,
-  "unknown: browser: job title not on page": 43,
-  "unknown: browser: no apply button": 12,
-  "unknown: page needs javascript": 4,
+  "unknown: browser: job title not on page": 26,
+  "open: ashby": 72,
+  "open: workday": 156,
   "unknown: workday 429": 64,
-  "unknown: workday 403": 4,
+  "unknown: workday 403": 10,
+  "unknown: browser: no apply button": 13,
+  "unknown: page needs javascript": 3,
+  "closed: page 404": 1,
+  "closed: browser: page says closed": 4,
+  "closed: page says closed": 2,
+  "closed: workday 404": 4,
+  "closed: redirected to not-found": 5,
   "open: browser: page has apply button": 1,
-  "unknown: workday 422": 1,
   "open: page has apply button": 5,
-  "closed: greenhouse 404": 1,
-  "unknown: browser: empty page": 1
+  "closed: greenhouse 404": 2,
+  "closed: ashby not listed": 1,
+  "closed: page 410": 1
  },
  "removed": [
   {
-   "title": "Medical Receptionist - NICU (Nights)",
-   "company": "Vanderbilt University Medical Center",
-   "url": "https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Medical-Receptionist---NICU--Nights-_R-70860",
-   "why": "not confirmed open, posted 8 days ago (workday 403)"
+   "title": "Remote Administrative Assistant",
+   "company": "Inspirit Senior Living",
+   "url": "https://jobs.gohire.io/inspirit-senior-living-v9wy1vyx/remote-administrative-assistant-311044/",
+   "why": "page 404"
   },
   {
-   "title": "Administrative Assistant 2 - Retail Food Program",
-   "company": "Team Georgia Careers",
-   "url": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Administrative-Assistant-2---Retail-Food-Program_JR0000009452",
+   "title": "International Remote Executive & Administrative Assistant ",
+   "company": "Seaside Vacation Homes",
+   "url": "https://seasidevacationhomes.applicantpro.com/jobs/4305388",
+   "why": "browser: page says: this position has been closed"
+  },
+  {
+   "title": "Administrative Assistant II",
+   "company": "Lexington Medical Center",
+   "url": "https://jobs.lexhealth.com/LMC/job/West-Columbia-Administrative-Assistant-II-SC-29169/1461239900/",
+   "why": "page says: position has been filled"
+  },
+  {
+   "title": "Administrative Assistant (PCT)",
+   "company": "DaVita Kidney Care",
+   "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/04451---Red-River-Dialysis/Administrative-Assistant--PCT-_R0491832",
+   "why": "workday 404"
+  },
+  {
+   "title": "Administrative Assistant (PCT)",
+   "company": "DaVita Kidney Care",
+   "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/02625---Lucedale-Dialysis/Administrative-Assistant--PCT-_R0491835-1",
+   "why": "workday 404"
+  },
+  {
+   "title": "Administrative Assistant",
+   "company": "DaVita Kidney Care",
+   "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/00477---Pearland-Dialysis/Administrative-Assistant_R0491650",
+   "why": "workday 404"
+  },
+  {
+   "title": "Administrative Assistant (Receptionist)",
+   "company": "Avardis Health",
+   "url": "https://exploreourcareeropportunities.applicantpro.com/jobs/4318029",
+   "why": "page says: this position has been closed"
+  },
+  {
+   "title": "Administrative Assistant",
+   "company": "DaVita Kidney Care",
+   "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/12692---Brooklyn-Community-At-Home/Administrative-Assistant_R0491589",
+   "why": "workday 404"
+  },
+  {
+   "title": "Business Office Manager (BOM)",
+   "company": "Laurelwood Community Living Center",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732479",
+   "why": "redirected to not-found"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "CoreWeave",
+   "url": "https://coreweave.com/careers/job?4737893006&board=coreweave&gh_jid=4737893006",
+   "why": "not confirmed open, posted 7 days ago (browser: job title not on page)"
+  },
+  {
+   "title": "Executive Assistant I",
+   "company": "UPMC",
+   "url": "https://upmcjobs.taleo.net/careersection/upmc_external/jobdetail.ftl?job=8669698056&lang=en",
+   "why": "not confirmed open, posted 7 days ago (browser: no apply button)"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Synovus",
+   "url": "https://myjobs.adp.com/synovuscareers/cx/job-details?reqId=5001244463906",
+   "why": "not confirmed open, posted 7 days ago (browser: job title not on page)"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Textron",
+   "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346875&lang=en",
+   "why": "not confirmed open, posted 7 days ago (browser: no apply button)"
+  },
+  {
+   "title": "Administrative Assistant",
+   "company": "Chevron",
+   "url": "https://chevron.wd5.myworkdayjobs.com/jobs/job/Houston-Texas-United-States-of-America/Administrative-Assistant_R000075568",
    "why": "not confirmed open, posted 8 days ago (workday 429)"
   },
   {
-   "title": "Administrative Assistant II - Preventative and Wellness Administration",
-   "company": "Cleveland Clinic",
-   "url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Administrative-Campus/Administrative-Assistant-II---Preventative-and-Wellness-Administration_362218",
+   "title": "Administrative Assistant",
+   "company": "Wells Fargo & Company",
+   "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHICAGO-IL/Administrative-Assistant_R-592584",
+   "why": "not confirmed open, posted 8 days ago (page needs javascript)"
+  },
+  {
+   "title": "Administrative Assistant",
+   "company": "Yale University",
+   "url": "https://yale.wd1.myworkdayjobs.com/external_career_site/job/Nieson-Irving-Harris-Bldg/Administrative-Assistant_140139WD",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Contract Administrative Coordinator -Human Services",
+   "company": "Weld County Government",
+   "url": "https://weldgov.wd5.myworkdayjobs.com/WeldCountyCareers/job/Greeley-CO/Contract-Administrative-Coordinator--Human-Services_JR102851",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Medical Receptionist - Main OR/PACU FT 5:30 am - 6:00 pm",
+   "company": "Vanderbilt University Medical Center",
+   "url": "https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Medical-Receptionist---Main-OR-PACU-FT-5-30-am---6-00-pm_R-73461-1",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant (Remote)",
+   "company": "CrowdStrike",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Executive-Assistant--Remote-_R31220",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant, REMA",
+   "company": "FINRA",
+   "url": "https://finra.wd1.myworkdayjobs.com/FINRA/job/Washington-DC-Job-Posting/Executive-Assistant--REMA_R-010528",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant to President & CEO",
+   "company": "UL Standards & Engagement",
+   "url": "https://ulse.wd5.myworkdayjobs.com/ulsecareers/job/Washington-DC/Executive-Assistant-to-President---CEO_JR1667-2",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant II (Human Resources)",
+   "company": "Stanford Health Care",
+   "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_External_Career_Site/job/300P-Hospital---B-Central-Core-100200---PALO-ALTO/Executive-Assistant-II--Human-Resources-_R2662777",
    "why": "not confirmed open, posted 8 days ago (workday 403)"
   },
   {
-   "title": "Administrative Coordinator",
-   "company": "The TJX Companies, Inc.",
-   "url": "https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Toledo-OH-43623/Administrative-Coordinator_REQ183327-1",
-   "why": "not confirmed open, posted 8 days ago (page needs javascript)"
+   "title": "Executive Assistant II, Amazon eXperiences and Upskilling ",
+   "company": "Amazon",
+   "url": "https://www.amazon.jobs/en/jobs/10634829",
+   "why": "not confirmed open, posted 8 days ago (browser: job title not on page)"
   },
   {
-   "title": "Tennis Receptionist",
-   "company": "Life Time Inc.",
-   "url": "https://wd1.myworkdaysite.com/recruiting/lifetime/lifetime/job/Plano-Tennis/Tennis-Receptionist_R-179627",
-   "why": "not confirmed open, posted 8 days ago (page needs javascript)"
+   "title": "Executive Assistant",
+   "company": "Marsh McLennan",
+   "url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/Executive-Assistant_R_373849",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
   },
   {
-   "title": "Front Office Manager - Catalina Hotel",
-   "company": "South Beach Group Hotels",
-   "url": "https://southbeachgroup.isolvedhire.com/jobs/1925242",
-   "why": "not confirmed open, posted 9 days ago (browser: job title not on page)"
+   "title": "Executive Assistant & Technical Projects Coordinator – Office of Technology",
+   "company": "Leidos",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Executive-Assistant---Technical-Projects-Coordinator---Office-of-Technology_R-00199688",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant - VP Chief Mergers & Acquisition, Antitrust Officer & VP Litigation",
+   "company": "Thermo Fisher Scientific",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Waltham-Massachusetts-USA/Executive-Assistant---VP-Chief-Mergers---Acquisition--Antitrust-Officer---VP-Litigation_R-01379366",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant to President",
+   "company": "Federal Reserve System",
+   "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Cleveland-OH/Executive-Assistant-to-President_R-0000034500",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "CVS Health",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Chicago-525-West-Monroe/Executive-Assistant_R1128107",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant, Office Services",
+   "company": "EisnerAmper",
+   "url": "https://eisneramper.wd1.myworkdayjobs.com/EisnerAmper_External/job/San-Francisco/Executive-Assistant--Office-Services_Req-9807",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant – Office of the CEO",
+   "company": "CI Financial",
+   "url": "https://ci.wd3.myworkdayjobs.com/CORIENT_EXTERNAL_CAREER-SITE/job/US-FL-Miami-830-Brickell-4900/Executive-Assistant---Office-of-the-CEO_JR6121",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant - Global Markets",
+   "company": "BMO",
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Executive-Assistant---Global-Markets_R260029789",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Business Coordinator & Executive Assistant",
+   "company": "BMO",
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Business-Coordinator_R260025162",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant, Group Insurance Claims & Service (Hybrid)",
+   "company": "Prudential Financial",
+   "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Fort-Washington-PA-USA/Executive-Assistant--Group-Insurance-Claims---Service--Hybrid-_R-125436-1",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "UL Research Institutes",
+   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Evanston-IL/Executive-Assistant_JR1664-1",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "NERA Executive Assistant (Washington, DC)",
+   "company": "Marsh McLennan",
+   "url": "https://mmc.wd1.myworkdayjobs.com/careers/job/Washington---Pennsylvania/NERA-Executive-Assistant--Washington--DC-_R_376762",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Technical Chief of Staff, Office of the CTO — Leidos",
+   "company": "Leidos",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Technical-Chief-of-Staff--Office-of-the-CTO---Leidos_R-00199616-1",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Chief of Staff & Head of Strategy and Planning, Retirement & Wealth Management",
+   "company": "Voya Financial",
+   "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/VP--Chief-of-Staff---Head-of-Strategy-and-Planning--Retirement---Wealth-Management_JR0033496",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Senior Director, Chief of Staff to the Chief Digital Information Officer",
+   "company": "BMC Software",
+   "url": "https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/Senior-Director--Chief-of-Staff-to-the-Chief-Digital-Information-Officer_52420",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Administrative Manager - Commissioner Pct. 4",
+   "company": "Fort Bend County",
+   "url": "https://fortbendcountytx.wd5.myworkdayjobs.com/ExternalCareers/job/Richmond-TX/Administrative-Manager---Commissioner-Pct-4_JR1786-12-26",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Administrative Director, Cancer Center: Plymouth, MA",
+   "company": "Beth Israel Lahey Health",
+   "url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Administrative-Director--Cancer-Center--Plymouth--MA_JR108371",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Administrative Assistant",
+   "company": "Equity LifeStyle Properties, Inc.",
+   "url": "https://equitylifestyleproperties.wd5.myworkdayjobs.com/ELS/job/Chicago-IL/Executive-Administrative-Assistant_R263892",
+   "why": "not confirmed open, posted 8 days ago (workday 429)"
+  },
+  {
+   "title": "Administrative Assistant to the Dean of Enrollment Management",
+   "company": "Kansas City Kansas Community College",
+   "url": "https://kckcc.applicantstack.com/x/detail/a2s0rr3p2n6q",
+   "why": "not confirmed open, posted 9 days ago (browser: empty page)"
+  },
+  {
+   "title": "Lead Administrative Assistant",
+   "company": "Vanderbilt University Medical Center",
+   "url": "https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Lead-Administrative-Assistant_R-73404-2",
+   "why": "not confirmed open, posted 9 days ago (workday 429)"
+  },
+  {
+   "title": "Chief of Staff",
+   "company": "Festool USA",
+   "url": "https://festoolusa.applicantstack.com/x/detail/a2nm3nrvx06i",
+   "why": "not confirmed open, posted 10 days ago (browser: empty page)"
   },
   {
    "title": "Executive Assistant",
    "company": "Okta",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501352",
-   "why": "not confirmed open, posted 9 days ago (browser: job title not on page)"
+   "why": "not confirmed open, posted 10 days ago (browser: job title not on page)"
   },
   {
    "title": "Executive Assistant",
-   "company": "OneMain Financial",
-   "url": "https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/West-Valley-City-UT/Executive-Assistant_R2612-53539",
-   "why": "not confirmed open, posted 10 days ago (workday 429)"
+   "company": "Travere Therapeutics",
+   "url": "https://travere.wd1.myworkdayjobs.com/TravereCareers/job/San-Diego/Executive-Assistant_R-101028",
+   "why": "not confirmed open, posted 11 days ago (workday 429)"
   },
   {
-   "title": "Executive Assistant to President",
-   "company": "Live Nation Entertainment",
-   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Executive-Assistant_JR-95139",
-   "why": "not confirmed open, posted 10 days ago (workday 429)"
-  },
-  {
-   "title": "Executive Assistant",
-   "company": "Fifth Third Bank",
-   "url": "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Frisco-TX/Executive-Assistant_R75165-1",
-   "why": "not confirmed open, posted 10 days ago (workday 429)"
-  },
-  {
-   "title": "Senior Executive Assistant - Technology, Digital Data, & AI - Full Time",
-   "company": "Sanford Health",
-   "url": "https://sanford.wd5.myworkdayjobs.com/SanfordHealth/job/SD-Sioux-Falls/Senior-Executive-Assistant---Virtual-Care---Full-Time_R-0274878",
-   "why": "not confirmed open, posted 10 days ago (workday 429)"
-  },
-  {
-   "title": "Senior Executive Assistant",
-   "company": "Citi",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Senior-Executive-Assistant_261016446",
-   "why": "not confirmed open, posted 10 days ago (workday 429)"
+   "title": "Executive Assistant - Austin, TX",
+   "company": "Decypher",
+   "url": "https://apply.clearcompany.com/decypher?jobId=cb2d824b-9f24-77a6-54e6-7b514ef58939",
+   "why": "not confirmed open, posted 11 days ago (browser: job title not on page)"
   },
   {
    "title": "Executive Assistant",
    "company": "MongoDB",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8474102",
-   "why": "not confirmed open, posted 10 days ago (browser: no apply button)"
+   "why": "not confirmed open, posted 11 days ago (browser: no apply button)"
   },
   {
-   "title": "Executive Assistant",
-   "company": "United Hebrew of New Rochelle",
-   "url": "https://uhgc.applicantpro.com/jobs/4308333",
+   "title": "Executive Assistant, CM",
+   "company": "Moss & Associates (Construction)",
+   "url": "https://mosscm.wd1.myworkdayjobs.com/Moss_Careers/job/FORT-LAUDERDALE-FL/Executive-Assistant--CM_R-3289",
+   "why": "not confirmed open, posted 12 days ago (workday 429)"
+  },
+  {
+   "title": "Executive Assistant to CEO",
+   "company": "Calpion/Plutus Health",
+   "url": "https://calpionplutus.bamboohr.com/careers/341",
    "why": "not confirmed open, posted 12 days ago (browser: job title not on page)"
   },
   {
-   "title": "Executive Assistant to the SVP of Marine Operations",
-   "company": "Five-S Group",
-   "url": "https://fivesgroup.applicantpro.com/jobs/4307035",
-   "why": "not confirmed open, posted 13 days ago (browser: job title not on page)"
+   "title": "CHIEF OF STAFF | MIAMI, FL",
+   "company": "Sorensen Staffing",
+   "url": "https://sorensenstaffing.zohorecruit.com/jobs/Careers/759066000005629005/CHIEF-OF-STAFF-MIAMI-FL",
+   "why": "browser: page says: no longer available"
   },
   {
    "title": "Executive Assistant",
-   "company": "Midtown Community Health",
-   "url": "https://midtownchc.applicantpro.com/jobs/4306123",
-   "why": "not confirmed open, posted 14 days ago (browser: job title not on page)"
+   "company": "Axon",
+   "url": "https://job-boards.greenhouse.io/axon/jobs/8228555003",
+   "why": "greenhouse 404"
   },
   {
-   "title": "Executive Assistant and Finance Operations Specialist",
-   "company": "Beloit College",
-   "url": "https://beloit.applicantpro.com/jobs/4305780",
-   "why": "not confirmed open, posted 14 days ago (browser: job title not on page)"
+   "title": "Receptionist every other Weekend",
+   "company": "PACS",
+   "url": "https://pacs.wd108.myworkdayjobs.com/pacs/job/Houston-Transitional-Care/Receptionist-every-other-Weekend_JR193235-1",
+   "why": "not confirmed open, posted 17 days ago (workday 403)"
   },
   {
-   "title": "Executive Assistant ",
-   "company": "The Millennium Group",
-   "url": "https://tmgofficeservices.applicantpro.com/jobs/4305710",
-   "why": "not confirmed open, posted 14 days ago (browser: job title not on page)"
+   "title": "Executive Assistant",
+   "company": "ADAPT Community Network",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730015",
+   "why": "redirected to not-found"
   },
   {
-   "title": "Director of Administration / Chief Financial Officer",
-   "company": "Watertown Municipal Utilities",
-   "url": "https://watertownmu.applicantpro.com/jobs/4306553",
-   "why": "not confirmed open, posted 14 days ago (browser: job title not on page)"
-  },
-  {
-   "title": "Executive Assistant I, Administrative Office of the President",
-   "company": "Advocate Health",
-   "url": "https://aah.wd115.myworkdayjobs.com/External/job/Advocate-Condell-Medical-Center---801-S-Milwaukee-Ave/Executive-Assistant-I--Administrative-Office-of-the-President_R289579",
-   "why": "not confirmed open, posted 15 days ago (workday 429)"
+   "title": "Executive Assistant",
+   "company": "Unison Health",
+   "url": "https://recruiting.ultipro.com/UNI1100UBHG/JobBoard/07c3b4ac-8250-47b4-8c10-d6a4ccb12459/OpportunityDetail?opportunityId=445f81b8-f6a0-45ee-a5d9-ddbdb7c5bba5",
+   "why": "not confirmed open, posted 17 days ago (browser: job title not on page)"
   },
   {
    "title": "Receptionist",
    "company": "MongoDB",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8473572",
-   "why": "not confirmed open, posted 16 days ago (browser: no apply button)"
+   "why": "not confirmed open, posted 17 days ago (browser: no apply button)"
   },
   {
    "title": "Executive Assistant",
-   "company": "The Raymond Corporation",
-   "url": "https://myjobs.adp.com/raymondcorpcareers/cx/job-details?reqId=5001242549206",
-   "why": "not confirmed open, posted 16 days ago (browser: job title not on page)"
+   "company": "Hanwha Defense USA Inc",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&jobId=972293&ccId=19000101_000003",
+   "why": "browser: page says: no longer accepting applications"
   },
   {
-   "title": "Administrative Assistant",
-   "company": "Habitat Health",
-   "url": "https://job-boards.greenhouse.io/habitathealth/jobs/5503811008",
-   "why": "greenhouse 404"
+   "title": "Executive Business Partner",
+   "company": "Handshake",
+   "url": "https://jobs.ashbyhq.com/handshake/0815b656-598c-4e76-83e9-88cfc0405030",
+   "why": "ashby not listed"
   },
   {
-   "title": "Executive Assistant to C-Suite",
-   "company": "Transamerica",
-   "url": "https://transamerica.wd5.myworkdayjobs.com/US/job/New-York-New-York/Executive-Assistant-to-C-Suite_MG1057",
-   "why": "not confirmed open, posted 21 days ago (workday 429)"
+   "title": "Sales Executive Assistant",
+   "company": "Biltmore Hotel Limited",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722569",
+   "why": "redirected to not-found"
   },
   {
    "title": "Executive Assistant",
-   "company": "Public Company Accounting Oversight Board (PCAOB)",
-   "url": "https://pcaobus.wd503.myworkdayjobs.com/PCAOB/job/Washington-DC/Executive-Assistant_R1347",
-   "why": "not confirmed open, posted 21 days ago (workday 429)"
+   "company": "Health Quality Innovators",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722524",
+   "why": "redirected to not-found"
   },
   {
-   "title": "Executive Assistant to the President and HR Coordinator - Providence Cristo Rey High School",
-   "company": "Archdiocese of Indianapolis",
-   "url": "https://archindy.applicantpro.com/jobs/4298012",
+   "title": "Administrative Assistant Full Time ",
+   "company": "SRM MANAGEMENT GROUP LLC",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/6F17FF6A28F4581F594E0CE254EB2DDE/jobs/358999",
+   "why": "not confirmed open, posted 20 days ago (browser: job title not on page)"
+  },
+  {
+   "title": "Accounting Administrative Assistant",
+   "company": "ServiceMaster Commercial Cleaning by Alliance",
+   "url": "https://servicemaster-clean-careers.careerplug.com/jobs/3724694/apps/new",
    "why": "not confirmed open, posted 21 days ago (browser: job title not on page)"
   },
   {
-   "title": "Executive Assistant to President & Chief Marketing Officer",
-   "company": "Bose Corporation",
-   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Executive-Assistant-to-President---Chief-Marketing-Officer_R29436",
-   "why": "not confirmed open, posted 21 days ago (workday 429)"
+   "title": "Mental Health Front Desk Receptionist",
+   "company": "Marvelous Counseling & Therapy PLLC",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4401941",
+   "why": "redirected to not-found"
   },
   {
-   "title": "Administrative Assistant",
-   "company": "Renaissance Recovery",
-   "url": "https://renaissancerecovery.isolvedhire.com/jobs/1918333",
-   "why": "not confirmed open, posted 21 days ago (browser: job title not on page)"
+   "title": "Administrative Assistant - Student Affairs - School of Dentistry",
+   "company": "UTHealth (University of Texas Health Science Center at Houston)",
+   "url": "https://uth.taleo.net/careersection/ex/jobdetail.ftl?job=260002O4&lang=en",
+   "why": "browser: page says: no longer available"
   },
   {
-   "title": "System Integration Administrative Assistant",
-   "company": "Clair Global Corporation",
-   "url": "https://clairglobal.isolvedhire.com/jobs/1917633",
-   "why": "not confirmed open, posted 21 days ago (browser: job title not on page)"
-  },
-  {
-   "title": "Retail Office Manager",
-   "company": "Intermountain Farmers Association (IFA)",
-   "url": "https://ifacoop.applicantpro.com/jobs/4298419",
-   "why": "not confirmed open, posted 21 days ago (browser: job title not on page)"
-  },
-  {
-   "title": "Clinic Receptionist",
-   "company": "CVRMC",
-   "url": "https://cvrmc.applicantpro.com/jobs/4298003",
-   "why": "not confirmed open, posted 21 days ago (browser: job title not on page)"
-  },
-  {
-   "title": "Executive Assistant II",
-   "company": "Group SSI",
-   "url": "https://groupssi.applicantpro.com/jobs/4297515",
-   "why": "not confirmed open, posted 22 days ago (browser: job title not on page)"
-  },
-  {
-   "title": "Executive Assistant III",
-   "company": "Group SSI",
-   "url": "https://groupssi.applicantpro.com/jobs/4297516",
-   "why": "not confirmed open, posted 22 days ago (browser: job title not on page)"
-  },
-  {
-   "title": "Executive Assistant I",
-   "company": "Group SSI",
-   "url": "https://groupssi.applicantpro.com/jobs/4297514",
+   "title": "Front Office Supervisor & Receptionist",
+   "company": "Revere Health",
+   "url": "https://reverehealth.bamboohr.com/careers/3113",
    "why": "not confirmed open, posted 22 days ago (browser: job title not on page)"
   },
   {
    "title": "Manager, Executive Assistant, Product & Technology",
    "company": "MongoDB",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8440363",
-   "why": "not confirmed open, posted 23 days ago (browser: no apply button)"
+   "why": "not confirmed open, posted 24 days ago (browser: no apply button)"
   },
   {
-   "title": "Medical Office Manager - Riverview",
-   "company": "ENT and Allergy of FL.",
-   "url": "https://entandallergyoffl.isolvedhire.com/jobs/1916691",
+   "title": "Executive Assistant to the EVP/COO",
+   "company": "Heritage Family Credit Union",
+   "url": "https://recruiting.ultipro.com/HER1011HFFCU/JobBoard/d64f3cb7-3474-43f1-8096-3e8e40b9ffff/OpportunityDetail?opportunityId=64d62460-1e71-40a5-8027-b686f4a5a439",
    "why": "not confirmed open, posted 24 days ago (browser: job title not on page)"
   },
   {
-   "title": "Chief of Staff, Development",
-   "company": "Marlene Meyerson JCC Manhattan",
-   "url": "https://jccmanhattan.isolvedhire.com/jobs/1914828",
-   "why": "not confirmed open, posted 27 days ago (browser: job title not on page)"
+   "title": "Front Office Manager",
+   "company": "Hillsboro Club",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/4433CB52F9A780AFF5318774AB82F6B6/jobs/58534",
+   "why": "not confirmed open, posted 25 days ago (browser: job title not on page)"
   },
   {
-   "title": "Chief of Staff / Practice Administrator",
-   "company": "Workforce Solutions, LLC",
-   "url": "https://workforcehrsolutions.isolvedhire.com/jobs/1913830",
-   "why": "not confirmed open, posted 28 days ago (browser: job title not on page)"
+   "title": "Chief of Staff to the CEO ",
+   "company": "Conga",
+   "url": "https://job-boards.greenhouse.io/conga/jobs/5253993007",
+   "why": "greenhouse 404"
+  },
+  {
+   "title": "Administrative Coordinator",
+   "company": "Primus Group",
+   "url": "https://www.comeet.com/jobs/primusgroup/59.007/administrative-coordinator/61.679",
+   "why": "not confirmed open, posted 25 days ago (browser: job title not on page)"
+  },
+  {
+   "title": "Executive Assistant - Job ID: 2097",
+   "company": "Ascendis Pharma",
+   "url": "https://jobs.workable.com/view/2mRCwNM8EJ47dG7fD4toaw/hybrid-executive-assistant---job-id%3A-2097-in-princeton-at-ascendis-pharma",
+   "why": "page 410"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "TJM PROPERTY MANAGEMENT INC",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/A7812331FE48B1DFCBADC65D49680289/jobs/215501",
+   "why": "not confirmed open, posted 29 days ago (browser: job title not on page)"
   },
   {
    "title": "Workplace Coordinator",
    "company": "MongoDB",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8402068",
-   "why": "not confirmed open, posted 37 days ago (browser: no apply button)"
+   "why": "not confirmed open, posted 38 days ago (browser: no apply button)"
   },
   {
    "title": "Executive Assistant",
    "company": "Okta",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336985",
-   "why": "not confirmed open, posted 41 days ago (browser: job title not on page)"
+   "why": "not confirmed open, posted 42 days ago (browser: job title not on page)"
   },
   {
    "title": "Executive Assistant",
    "company": "MongoDB",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8331447",
-   "why": "not confirmed open, posted 54 days ago (browser: no apply button)"
-  },
-  {
-   "title": "Chief of Staff",
-   "company": "SeatGeek",
-   "url": "https://seatgeek.com/jobs/8331970?gh_jid=8331970",
-   "why": "not confirmed open, posted 59 days ago (browser: empty page)"
+   "why": "not confirmed open, posted 55 days ago (browser: no apply button)"
   }
  ]
 }
