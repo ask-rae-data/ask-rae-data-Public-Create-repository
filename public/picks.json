@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T18:41:32.742Z",
+ "generatedAt": "2026-12-31T18:59:53.564Z",
  "featured": [
   {
    "title": "(US) Executive Administrative Assistant",
@@ -13,38 +13,38 @@
    "url": "https://jobs.workable.com/view/7rvj7ZCak1Po1rLyGf1EVC/hybrid-(us)-executive-administrative-assistant-in-austin-at-poet-technologies",
    "source": "Workable",
    "level": "ea",
-   "verified": "2026-12-30",
+   "verified": "2026-12-31",
    "payText": "$90K–$120K"
   },
   {
-   "title": "Executive Assistant, GTM",
-   "company": "Halter",
-   "city": "Boulder",
-   "state": "CO",
-   "workplace": "Hybrid",
-   "payMin": 107000,
-   "payMax": 107000,
-   "posted": "2026-12-23T21:54:54.139",
-   "url": "https://jobs.ashbyhq.com/halter/3ee94381-f75d-42cd-ba89-fac41fb3865d",
-   "source": "Ashby",
+   "title": "Executive Assistant, On-site",
+   "company": "Monogram Health",
+   "city": "Brentwood",
+   "state": "TN",
+   "workplace": "On-site",
+   "payMin": 80072,
+   "payMax": 104094,
+   "posted": "2026-12-30T18:57:37.634",
+   "url": "https://jobs.workable.com/view/mQKLudrQWwC2tjY1hWgH4t/executive-assistant%2C-on-site-in-brentwood-at-monogram-health",
+   "source": "Workable",
    "level": "ea",
-   "verified": "2026-12-30",
-   "payText": "$107K"
+   "verified": "2026-12-31",
+   "payText": "$80K–$104K"
   },
   {
-   "title": "Senior Executive Assistant",
-   "company": "Citi",
-   "city": "Chicago",
-   "state": "IL",
-   "workplace": "Hybrid",
-   "payMin": 81010,
-   "payMax": 105690,
-   "posted": "2026-12-28T00:00:00",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Chicago-Illinois-United-States/Senior-Executive-Assistant_261016543",
-   "source": "Workday",
-   "level": "senior",
-   "verified": "2026-12-30",
-   "payText": "$81K–$106K"
+   "title": "Executive Administrative Assistant",
+   "company": "Jack Link's Protein Snacks",
+   "city": "Minneapolis",
+   "state": "MN",
+   "workplace": "On-site",
+   "payMin": 80000,
+   "payMax": 100000,
+   "posted": "2026-12-28T23:00:39.431",
+   "url": "https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000169178534-executive-administrative-assistant",
+   "source": "SmartRecruiters",
+   "level": "ea",
+   "verified": "2026-12-31",
+   "payText": "$80K–$100K"
   }
  ],
  "post": [
@@ -60,7 +60,7 @@
    "url": "https://job-boards.greenhouse.io/virtru/jobs/4766505005",
    "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "title": "Executive Assistant",
@@ -74,7 +74,7 @@
    "url": "https://jobs.ashbyhq.com/general-medicine/5dad477f-de42-4a05-b9e4-80ad9d0e787e",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "title": "(External) [Opportunistic Hire] Senior Executive Assistant",
@@ -88,35 +88,35 @@
    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8518292",
    "source": "Greenhouse",
    "level": "senior",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "title": "Executive Assistant",
-   "company": "Verizon",
-   "city": "San Jose",
+   "company": "Golden State",
+   "city": "San Francisco",
    "state": "CA",
-   "workplace": "Hybrid",
-   "payMin": 71500,
-   "payMax": 140000,
-   "posted": "2026-12-29T00:00:00",
-   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Executive-Assistant_R-1104690",
-   "source": "Workday",
+   "workplace": "On-site",
+   "payMin": 118560,
+   "payMax": 124800,
+   "posted": "2026-12-30T17:17:43",
+   "url": "https://job-boards.greenhouse.io/goldenstate/jobs/8508259",
+   "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
-   "title": "Legal Executive Assistant",
-   "company": "DLA Piper",
-   "city": "New York",
-   "state": "NY",
+   "title": "Administrative Assistant, Nuclear QA ",
+   "company": "TerraPower LLC.",
+   "city": "Bellevue",
+   "state": "WA",
    "workplace": "Hybrid",
-   "payMin": 98550,
-   "payMax": 130582,
-   "posted": "2026-12-28T00:00:00",
-   "url": "https://dlapiper.wd1.myworkdayjobs.com/dlapiper/job/New-York-NY/Legal-Executive-Assistant_R2026-3228-1",
-   "source": "Workday",
-   "level": "ea",
-   "verified": "2026-12-30"
+   "payMin": 93832,
+   "payMax": 121860,
+   "posted": "2026-12-30T00:20:18",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4572148009",
+   "source": "Greenhouse",
+   "level": "admin",
+   "verified": "2026-12-31"
   }
  ]
 }
