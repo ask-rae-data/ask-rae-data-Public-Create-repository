@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:59:53.564Z",
+ "generatedAt": "2027-01-01T19:07:41.806Z",
  "featured": [
   {
    "title": "(US) Executive Administrative Assistant",
@@ -13,7 +13,7 @@
    "url": "https://jobs.workable.com/view/7rvj7ZCak1Po1rLyGf1EVC/hybrid-(us)-executive-administrative-assistant-in-austin-at-poet-technologies",
    "source": "Workable",
    "level": "ea",
-   "verified": "2026-12-31",
+   "verified": "2027-01-01",
    "payText": "$90K–$120K"
   },
   {
@@ -28,7 +28,7 @@
    "url": "https://jobs.workable.com/view/mQKLudrQWwC2tjY1hWgH4t/executive-assistant%2C-on-site-in-brentwood-at-monogram-health",
    "source": "Workable",
    "level": "ea",
-   "verified": "2026-12-31",
+   "verified": "2027-01-01",
    "payText": "$80K–$104K"
   },
   {
@@ -43,25 +43,11 @@
    "url": "https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000169178534-executive-administrative-assistant",
    "source": "SmartRecruiters",
    "level": "ea",
-   "verified": "2026-12-31",
+   "verified": "2027-01-01",
    "payText": "$80K–$100K"
   }
  ],
  "post": [
-  {
-   "title": "Executive Assistant",
-   "company": "Virtru",
-   "city": "Washington",
-   "state": "DC",
-   "workplace": "On-site",
-   "payMin": 140000,
-   "payMax": 175000,
-   "posted": "2026-12-28T14:22:48",
-   "url": "https://job-boards.greenhouse.io/virtru/jobs/4766505005",
-   "source": "Greenhouse",
-   "level": "ea",
-   "verified": "2026-12-31"
-  },
   {
    "title": "Executive Assistant",
    "company": "General Medicine",
@@ -74,7 +60,7 @@
    "url": "https://jobs.ashbyhq.com/general-medicine/5dad477f-de42-4a05-b9e4-80ad9d0e787e",
    "source": "Ashby",
    "level": "ea",
-   "verified": "2026-12-31"
+   "verified": "2027-01-01"
   },
   {
    "title": "(External) [Opportunistic Hire] Senior Executive Assistant",
@@ -88,7 +74,35 @@
    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8518292",
    "source": "Greenhouse",
    "level": "senior",
-   "verified": "2026-12-31"
+   "verified": "2027-01-01"
+  },
+  {
+   "title": "Executive Assistant",
+   "company": "Distributed Spectrum",
+   "city": "New York",
+   "state": "NY",
+   "workplace": "On-site",
+   "payMin": 100000,
+   "payMax": 135000,
+   "posted": "2026-12-31T17:11:31.681",
+   "url": "https://jobs.ashbyhq.com/distributed-spectrum/20bf1c27-f2f3-4257-994f-0dfea0dc15cb",
+   "source": "Ashby",
+   "level": "ea",
+   "verified": "2027-01-01"
+  },
+  {
+   "title": "Executive Assistant, Amazon Leo - Direct to Device",
+   "company": "Amazon",
+   "city": "Arlington",
+   "state": "VA",
+   "workplace": "On-site",
+   "payMin": 74200,
+   "payMax": 129800,
+   "posted": "2026-12-31T00:00:00",
+   "url": "https://www.amazon.jobs/en/jobs/10640427",
+   "source": "In-house",
+   "level": "ea",
+   "verified": "2027-01-01"
   },
   {
    "title": "Executive Assistant",
@@ -102,21 +116,7 @@
    "url": "https://job-boards.greenhouse.io/goldenstate/jobs/8508259",
    "source": "Greenhouse",
    "level": "ea",
-   "verified": "2026-12-31"
-  },
-  {
-   "title": "Administrative Assistant, Nuclear QA ",
-   "company": "TerraPower LLC.",
-   "city": "Bellevue",
-   "state": "WA",
-   "workplace": "Hybrid",
-   "payMin": 93832,
-   "payMax": 121860,
-   "posted": "2026-12-30T00:20:18",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4572148009",
-   "source": "Greenhouse",
-   "level": "admin",
-   "verified": "2026-12-31"
+   "verified": "2027-01-01"
   }
  ]
 }
